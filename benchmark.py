@@ -55,8 +55,11 @@ def predict(q, mode, config):
         raise RuntimeError('Unexpected thinking mode. Check Ollama version and qwen3:4b tag.')
     n=last['eval_count']
     duration=last['eval_duration']/1e9
-    final=answer.strip().split('\n')[-1].strip()
-    pred=number(final[4:]) if final.startswith('####') else None
+    match = re.search(
+        r'####\s*([+-]?[\d,]+(?:\.\d+)?)\s*$',
+        answer.strip()
+    )
+    pred = number(match.group(1)) if match else None
     return dict(answer=answer,prediction=str(pred) if pred is not None else None,
         seconds=time.perf_counter()-start,ttft=first,visible_s=visible,
         tokens=n,thinking_chars=chars,tps=n/duration if duration else None,
@@ -89,7 +92,7 @@ def main():
     ids=list(range(len(ds)))
     random.Random(42).shuffle(ids)
     config=dict(model=model,options=dict(num_ctx=8192,num_predict=2048,temperature=0,seed=42))
-    out=Path('results_budget_4096')/(tag['digest'][:12]+'-'+ds._fingerprint)
+    out=Path('results_budget_4096_fixed_parser')/(tag['digest'][:12]+'-'+ds._fingerprint)
     out.mkdir(parents=True,exist_ok=True)
     (out/'config.json').write_text(json.dumps(dict(config,tag=tag,sample_seed=42),indent=2))
     rows=[]

@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the maximum number of boxes that can be loaded onto the truck without exceeding the bridge's weight limit, we begin by analyzing the given constraints:\n\n- The **bridge** can carry a maximum of **5000 pounds**.\n- The **combined weight** of the driver and the **empty truck** is **3755 pounds**.\n- Each **box** weighs **15 pounds**.\n\n---\n\n### Step 1: Define the total weight constraint\n\nLet $ n $ be the number of boxes. Then the total weight of the system (driver + empty truck + boxes) is:\n\n$$\n\\text{Total weight} = 3755 + 15n\n$$\n\nThis must not exceed the bridge's weight limit:\n\n$$\n3755 + 15n \\leq 5000\n$$\n\n---\n\n### Step 2: Solve for $ n $\n\nSubtract 3755 from both sides:\n\n$$\n15n \\leq 5000 - 3755\n$$\n\n$$\n15n \\leq 1245\n$$\n\nNow divide both sides by 15:\n\n$$\nn \\leq \\frac{1245}{15} = 83\n$$\n\nSo the maximum integer value of $ n $ is **83**.\n\n---\n\n### Step 3: Verify the result\n\nIf $ n = 83 $:\n\n$$\n\\text{Weight of 83 boxes} = 83 \\times 15 = 1245 \\text{ pounds}\n$$\n$$\n\\text{Total weight} = 3755 + 1245 = 5000 \\text{ pounds}\n$$\n\nThis is exactly the bridge's weight limit, so it is **allowed**.\n\nIf $ n = 84 $:\n\n$$\n\\text{Weight of 84 boxes} = 84 \\times 15 = 1260 \\text{ pounds}\n$$\n$$\n\\text{Total weight} = 3755 + 1260 = 5015 \\text{ pounds} > 5000\n$$\n\nThis exceeds the limit, so **84 boxes is not allowed**.\n\n---\n\n### Final Answer\n\n#### 83",
+  "prediction": "83",
+  "seconds": 21.896278899999743,
+  "ttft": 0.12997379999978875,
+  "visible_s": 13.403924899999765,
+  "tokens": 1292,
+  "thinking_chars": 1852,
+  "tps": 59.35854000779379,
+  "truncated": false,
+  "id": 57,
+  "thinking": true,
+  "question": "A wooden bridge can carry no more than 5000 pounds. A delivery truck filled with identical boxes, each weighing 15 pounds, will pass over the bridge. The combined weight of the driver and the empty truck is 3755 pounds. What is the maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit?",
+  "gold": "83",
+  "correct": true,
+  "peak_gpu_mib": 4264
+}

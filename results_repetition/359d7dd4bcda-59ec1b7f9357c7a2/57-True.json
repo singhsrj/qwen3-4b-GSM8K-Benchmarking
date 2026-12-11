@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the maximum number of boxes that can be loaded onto the truck without exceeding the bridge's weight limit, we start by analyzing the given data:\n\n- The **maximum allowable weight** for the bridge is **5000 pounds**.\n- The **combined weight** of the driver and empty truck is **3755 pounds**.\n- Each box weighs **15 pounds**.\n\n---\n\n### Step 1: Define the Total Weight Constraint\n\nLet $ n $ represent the number of boxes. Then the total weight on the bridge when carrying these boxes will be:\n\n$$\n\\text{Total weight} = \\text{Driver + Empty Truck} + (\\text{Weight of } n \\text{ boxes}) = 3755 + 15n\n$$\n\nWe want this to not exceed the bridge's limit:\n\n$$\n3755 + 15n \\leq 5000\n$$\n\n---\n\n### Step 2: Solve for $ n $\n\nSubtract 3755 from both sides:\n\n$$\n15n \\leq 5000 - 3755 = 1245\n$$\n\nNow divide both sides by 15:\n\n$$\nn \\leq \\frac{1245}{15} = 83\n$$\n\nSo, the maximum integer value of $ n $ that satisfies the inequality is **83**.\n\n---\n\n### Step 3: Verify the Result\n\nIf $ n = 83 $, then the weight of the boxes is:\n\n$$\n15 \\times 83 = 1245 \\text{ pounds}\n$$\n\nAdding this to the driver and empty truck:\n\n$$\n3755 + 1245 = 5000 \\text{ pounds}\n$$\n\nThis exactly matches the bridge's weight limit. Therefore, loading **83 boxes** does not exceed the limit.\n\nTrying one more box (i.e., $ n = 84 $) would result in:\n\n$$\n15 \\times 84 = 1260 \\Rightarrow 3755 + 1260 = 5015 > 5000\n$$\n\nWhich exceeds the limit.\n\n---\n\n### Final Answer\n\n#### 83",
+  "prediction": "83",
+  "seconds": 28.266880899999705,
+  "ttft": 0.16696090000004915,
+  "visible_s": 19.606934399999773,
+  "tokens": 1591,
+  "thinking_chars": 2746,
+  "tps": 56.62004522557251,
+  "truncated": false,
+  "id": 57,
+  "thinking": true,
+  "question": "A wooden bridge can carry no more than 5000 pounds. A delivery truck filled with identical boxes, each weighing 15 pounds, will pass over the bridge. The combined weight of the driver and the empty truck is 3755 pounds. What is the maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit?",
+  "gold": "83",
+  "correct": true,
+  "peak_gpu_mib": 4178
+}

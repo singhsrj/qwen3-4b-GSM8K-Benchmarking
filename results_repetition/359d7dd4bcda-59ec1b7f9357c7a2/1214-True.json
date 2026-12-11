@@ -1,0 +1,17 @@
+{
+  "answer": "Jordan has 2 children who require 5 diaper changes per day each. Therefore, the total number of diaper changes needed per day is:\n\n$$\n2 \\text{ children} \\times 5 \\text{ changes per child} = 10 \\text{ diaper changes}\n$$\n\nJordan's wife changes half of these diapers. Half of 10 is:\n\n$$\n\\frac{10}{2} = 5\n$$\n\nThus, Jordan changes the remaining half of the diapers per day.\n\n#### 5",
+  "prediction": "5",
+  "seconds": 16.839349999999286,
+  "ttft": 0.18074089999936405,
+  "visible_s": 14.934712499999478,
+  "tokens": 957,
+  "thinking_chars": 3202,
+  "tps": 57.44864964157625,
+  "truncated": false,
+  "id": 1214,
+  "thinking": true,
+  "question": "Jordan has 2 children who wear diapers.  Each child requires 5 diaper changes per day.  Jordan's wife changes half of the diapers.  How many diapers does Jordan change per day?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4191
+}

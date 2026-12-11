@@ -1,0 +1,17 @@
+{
+  "answer": "Dominick saw 20 helmets.  \n- Robots = half of helmets = $ \\frac{20}{2} = 10 $  \n- Footballs = twice helmets = $ 20 \\times 2 = 40 $  \nTotal items = $ 10 + 20 + 40 = 70 $\n\n#### 70",
+  "prediction": "70",
+  "seconds": 16.54212069999994,
+  "ttft": 0.13572559999920486,
+  "visible_s": 15.184467399999448,
+  "tokens": 927,
+  "thinking_chars": 3021,
+  "tps": 56.51465869535637,
+  "truncated": false,
+  "id": 1252,
+  "thinking": true,
+  "question": "Dominick went to his team's changing room and saw half as many robots as helmets and half as many helmets as footballs kept there. If there were 20 helmets, calculate the total number of items Dominick saw.",
+  "gold": "70",
+  "correct": true,
+  "peak_gpu_mib": 4210
+}

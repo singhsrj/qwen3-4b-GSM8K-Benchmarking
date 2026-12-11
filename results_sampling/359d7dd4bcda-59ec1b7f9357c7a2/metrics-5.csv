@@ -1,0 +1,3 @@
+﻿thinking,questions,accuracy_pct,unparsed,truncated,mean_seconds,mean_ttft,mean_visible_s,mean_tokens,mean_thinking_chars,mean_tps,max_peak_gpu_mib
+False,5,80.0,1,1,18.439,0.143,0.143,1019.6,0,55.406,4232
+True,5,80.0,1,1,19.779,0.143,12.284,1083.4,3071.4,55.396,4300

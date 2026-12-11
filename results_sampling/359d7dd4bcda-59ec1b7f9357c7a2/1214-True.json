@@ -1,0 +1,17 @@
+{
+  "answer": "#### 5",
+  "prediction": "5",
+  "seconds": 3.87841329999992,
+  "ttft": 0.14424760000019887,
+  "visible_s": 3.8274127000004228,
+  "tokens": 215,
+  "thinking_chars": 817,
+  "tps": 57.57012308760084,
+  "truncated": false,
+  "id": 1214,
+  "thinking": true,
+  "question": "Jordan has 2 children who wear diapers.  Each child requires 5 diaper changes per day.  Jordan's wife changes half of the diapers.  How many diapers does Jordan change per day?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4300
+}

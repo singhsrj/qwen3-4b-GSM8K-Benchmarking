@@ -20,6 +20,14 @@ def number(s):
 def predict(q, mode, config):
     body=dict(config,think=mode,stream=True,messages=[dict(role='user',
         content=q+'\nSolve the problem. End with a separate line containing #### followed by only the numeric answer, without units.')])
+    body["options"] = {
+        **config["options"],
+        "temperature": 0.6 if mode else 0.7,
+        "top_p": 0.95 if mode else 0.8,
+        "top_k": 20,
+        "min_p": 0.0
+    }
+
     start=time.perf_counter()
     first=visible=None
     answer=''
@@ -80,7 +88,7 @@ def main():
     ids=list(range(len(ds)))
     random.Random(42).shuffle(ids)
     config=dict(model=model,options=dict(num_ctx=8192,num_predict=2048,temperature=0,seed=42))
-    out=Path('results')/(tag['digest'][:12]+'-'+ds._fingerprint)
+    out=Path('results_sampling')/(tag['digest'][:12]+'-'+ds._fingerprint)
     out.mkdir(parents=True,exist_ok=True)
     (out/'config.json').write_text(json.dumps(dict(config,tag=tag,sample_seed=42),indent=2))
     rows=[]

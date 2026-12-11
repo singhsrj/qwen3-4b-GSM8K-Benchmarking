@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's try to figure out how many diapers Jordan changes per day. So, first, the problem says Jordan has 2 children who wear diapers. Each child needs 5 diaper changes per day. Hmm, so total diaper changes per day for both children would be 2 kids times 5 changes each. Let me calculate that: 2 * 5 = 10. So total diaper changes per day is 10.\n\nThen, Jordan's wife changes half of the diapers. Wait, so the total diaper changes are 10, and the wife changes half of them. So half of 10 is 5. That means Jordan's wife changes 5 diapers per day. Therefore, the remaining diaper changes would be what Jordan changes. Since total is 10, and wife does 5, Jordan does 10 - 5 = 5. Wait, but let me make sure.\n\nWait, maybe I need to think differently. Let's rephrase: Each child requires 5 diaper changes per day. So for two children, that's 2 * 5 = 10 diaper changes per day total. Then, Jordan's wife changes half of the diapers. So half of 10 is 5. So the wife changes 5, which means Jordan changes the other half, which is 5. So Jordan changes 5 diapers per day.\n\nWait, but maybe the question is phrased as \"how many diapers does Jordan change per day\". So yes, the answer is 5. Let me check again.\n\nTotal diaper changes per day: 2 children * 5 = 10.\n\nWife changes half of the diapers: 10 / 2 = 5.\n\nTherefore, Jordan changes the remaining half: 10 - 5 = 5.\n\nYes, that seems right. So the answer is 5.\n</think>\n\nJordan has 2 children, each requiring 5 diaper changes per day. Total diaper changes per day: $2 \\times 5 = 10$. Jordan's wife changes half of the diapers, so $10 \\div 2 = 5$. Therefore, Jordan changes the remaining half: $10 - 5 = 5$.\n\n#### 5",
+  "prediction": "5",
+  "seconds": 7.648850499999753,
+  "ttft": 0.06632790000003297,
+  "visible_s": 0.06632790000003297,
+  "tokens": 463,
+  "thinking_chars": 0,
+  "tps": 61.06192892919005,
+  "truncated": false,
+  "id": 1214,
+  "thinking": false,
+  "question": "Jordan has 2 children who wear diapers.  Each child requires 5 diaper changes per day.  Jordan's wife changes half of the diapers.  How many diapers does Jordan change per day?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4166
+}

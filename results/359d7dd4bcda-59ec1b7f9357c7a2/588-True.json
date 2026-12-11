@@ -1,0 +1,17 @@
+{
+  "answer": "Jared starts with a typing speed of 47 WPM. After some lessons, his speed increases to 52 WPM. He then increases it once more by 5 WPM, resulting in a third measurement of $52 + 5 = 57$ WPM. The three measurements are 47, 52, and 57.\n\nTo find the average:\n$$\n\\text{Average} = \\frac{47 + 52 + 57}{3} = \\frac{156}{3} = 52\n$$\n\n#### 52",
+  "prediction": "52",
+  "seconds": 11.17883860000029,
+  "ttft": 0.12913879999996425,
+  "visible_s": 9.032484700000168,
+  "tokens": 663,
+  "thinking_chars": 1590,
+  "tps": 60.00353504989299,
+  "truncated": false,
+  "id": 588,
+  "thinking": true,
+  "question": "Jared is trying to increase his typing speed. He starts with 47 words per minute (WPM). After some lessons the next time he tests his typing speed it has increased to 52 WPM. If he continues to increase his typing speed once more by 5 words, what will be the average of the three measurements?",
+  "gold": "52",
+  "correct": true,
+  "peak_gpu_mib": 4248
+}

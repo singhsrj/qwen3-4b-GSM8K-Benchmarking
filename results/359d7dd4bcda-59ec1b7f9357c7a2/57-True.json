@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the maximum number of boxes that can be loaded onto the truck without exceeding the bridge's weight limit, we begin by analyzing the total weight constraint.\n\n---\n\n### Step 1: Understand the Weight Constraints\n\n- The **bridge's maximum capacity** is **5000 pounds**.\n- The **combined weight of the driver and empty truck** is **3755 pounds**.\n- Each **box weighs 15 pounds**.\n\nLet $ n $ represent the number of boxes that can be added to the truck.\n\nThe **total weight** of the system (driver + truck + boxes) is:\n\n$$\n\\text{Total Weight} = 3755 + 15n\n$$\n\nWe want this total weight to **not exceed** 5000 pounds:\n\n$$\n3755 + 15n \\leq 5000\n$$\n\n---\n\n### Step 2: Solve the Inequality\n\nSubtract 3755 from both sides:\n\n$$\n15n \\leq 5000 - 3755 = 1245\n$$\n\nNow divide both sides by 15:\n\n$$\nn \\leq \\frac{1245}{15} = 83\n$$\n\nSo, the **maximum integer value** of $ n $ that satisfies the inequality is **83**.\n\n---\n\n### Step 3: Verify the Result\n\nIf $ n = 83 $:\n\n$$\n\\text{Total weight} = 3755 + (15 \\times 83) = 3755 + 1245 = 5000\n$$\n\nThis is exactly the bridge's weight limit, so it is acceptable.\n\nIf $ n = 84 $:\n\n$$\n\\text{Total weight} = 3755 + (15 \\times 84) = 3755 + 1260 = 5015 > 5000\n$$\n\nThis exceeds the limit, so **84 boxes** would not be allowed.\n\n---\n\n### Final Answer\n\n#### 83",
+  "prediction": "83",
+  "seconds": 21.800484699999743,
+  "ttft": 0.1743609000000106,
+  "visible_s": 13.884072500000002,
+  "tokens": 1264,
+  "thinking_chars": 1956,
+  "tps": 58.448788572558975,
+  "truncated": false,
+  "id": 57,
+  "thinking": true,
+  "question": "A wooden bridge can carry no more than 5000 pounds. A delivery truck filled with identical boxes, each weighing 15 pounds, will pass over the bridge. The combined weight of the driver and the empty truck is 3755 pounds. What is the maximum number of boxes which can be loaded onto the truck while not exceeding the bridge's weight limit?",
+  "gold": "83",
+  "correct": true,
+  "peak_gpu_mib": 4248
+}

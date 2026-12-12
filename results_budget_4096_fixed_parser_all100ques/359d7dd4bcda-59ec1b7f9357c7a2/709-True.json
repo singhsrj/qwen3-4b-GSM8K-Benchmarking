@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the total number of quarts of ice cream made in 48 hours, we analyze the production rates for both chocolate and vanilla ice cream.\n\n---\n\n### Step 1: Determine Chocolate Production Rate\n\nThe factory makes **100 quarts of chocolate ice cream in 2 hours**.\n\n$$\n\\text{Chocolate rate} = \\frac{100 \\text{ quarts}}{2 \\text{ hours}} = 50 \\text{ quarts/hour}\n$$\n\nIn **48 hours**, the amount of chocolate ice cream produced is:\n\n$$\n50 \\text{ quarts/hour} \\times 48 \\text{ hours} = 2400 \\text{ quarts}\n$$\n\n---\n\n### Step 2: Determine Vanilla Production Rate\n\nThe factory makes **50 quarts of vanilla ice cream in 4 hours**.\n\n$$\n\\text{Vanilla rate} = \\frac{50 \\text{ quarts}}{4 \\text{ hours}} = 12.5 \\text{ quarts/hour}\n$$\n\nIn **48 hours**, the amount of vanilla ice cream produced is:\n\n$$\n12.5 \\text{ quarts/hour} \\times 48 \\text{ hours} = 600 \\text{ quarts}\n$$\n\n---\n\n### Step 3: Total Quarts Produced in 48 Hours\n\n$$\n\\text{Total quarts} = 2400 \\text{ (chocolate)} + 600 \\text{ (vanilla)} = 3000\n$$\n\n---\n\n#### 3000",
+  "prediction": "3000",
+  "seconds": 22.725303500001246,
+  "ttft": 0.16249250000146276,
+  "visible_s": 16.761986000001343,
+  "tokens": 1341,
+  "thinking_chars": 2918,
+  "tps": 59.431057314407575,
+  "truncated": false,
+  "id": 709,
+  "thinking": true,
+  "question": "An ice cream factory makes 100 quarts of chocolate ice cream in 2 hours.  It can make 50 quarts of vanilla ice cream in 4 hours.  How many quarts in total would be made in 48 hours?",
+  "gold": "3000",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

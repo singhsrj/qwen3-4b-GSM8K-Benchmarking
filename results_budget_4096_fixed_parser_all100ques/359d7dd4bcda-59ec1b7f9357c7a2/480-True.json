@@ -1,0 +1,17 @@
+{
+  "answer": "Ben has 4 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many blue tubes as Ben: $ \\frac{4}{2} = 2 $. Jasper also has three times as many yellow tubes as Ben: $ 3 \\times 3 = 9 $. Adding these together, Jasper has $ 2 + 9 = 11 $ tubes of paint.\n\n####\n11",
+  "prediction": "11",
+  "seconds": 7.941944299998795,
+  "ttft": 0.08437959999901068,
+  "visible_s": 6.5201122999988,
+  "tokens": 479,
+  "thinking_chars": 1359,
+  "tps": 60.962727464790525,
+  "truncated": false,
+  "id": 480,
+  "thinking": true,
+  "question": "Ben has 4 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many tubes of blue paint as Ben, and three times as many tubes of yellow paint as Ben. How many tubes of paint does Jasper have?",
+  "gold": "11",
+  "correct": true,
+  "peak_gpu_mib": 4179
+}

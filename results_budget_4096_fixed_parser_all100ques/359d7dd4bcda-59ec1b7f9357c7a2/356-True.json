@@ -1,0 +1,17 @@
+{
+  "answer": "Dean initially has $28.  \nHe spends:  \n- 6 toy cars \u00d7 $2 = $12  \n- 5 teddy bears \u00d7 $1 = $5  \nTotal spent = $12 + $5 = $17  \n\nMoney left after purchase: $28 - $17 = $11  \nMother gives extra $10: $11 + $10 = $21  \n\n####21",
+  "prediction": "21",
+  "seconds": 9.04749989999982,
+  "ttft": 0.10111260000121547,
+  "visible_s": 7.5200488999998925,
+  "tokens": 543,
+  "thinking_chars": 1328,
+  "tps": 60.69595117765236,
+  "truncated": false,
+  "id": 356,
+  "thinking": true,
+  "question": "Dean's mother gave him $28 to go to the toy store. Dean bought 6 toy cars and 5 teddy bears. Each toy car cost $2 and each teddy bear cost $1. His mother then feels generous and decides to give him an extra $10. How much money does Dean have left?",
+  "gold": "21",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

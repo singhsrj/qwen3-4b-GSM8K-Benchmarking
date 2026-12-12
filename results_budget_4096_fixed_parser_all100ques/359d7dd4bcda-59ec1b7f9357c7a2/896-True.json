@@ -1,0 +1,17 @@
+{
+  "answer": "John rents his car 10 times a month for 3 hours each time, totaling $10 \\times 3 = 30$ hours per month. At $25 per hour, his total income is $30 \\times 25 = 750$. His car payment is $500. Profit is calculated as income minus expenses: $750 - 500 = 250$.\n\n#### 250",
+  "prediction": "250",
+  "seconds": 9.0701767999999,
+  "ttft": 0.2046184999999241,
+  "visible_s": 7.448624499998914,
+  "tokens": 539,
+  "thinking_chars": 1444,
+  "tps": 60.8015814277001,
+  "truncated": false,
+  "id": 896,
+  "thinking": true,
+  "question": "John rents his car out 10 times a month for 3 hours each time.  He gets paid $25 an hour.  If his car payment is $500, how much profit does he make on his car?",
+  "gold": "250",
+  "correct": true,
+  "peak_gpu_mib": 4179
+}

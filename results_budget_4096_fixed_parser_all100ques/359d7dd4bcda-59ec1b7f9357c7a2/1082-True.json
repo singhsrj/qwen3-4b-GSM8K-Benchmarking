@@ -1,0 +1,17 @@
+{
+  "answer": "",
+  "prediction": null,
+  "seconds": 73.89152909999939,
+  "ttft": 0.3256736000003002,
+  "visible_s": null,
+  "tokens": 4096,
+  "thinking_chars": 16650,
+  "tps": 55.678680293479935,
+  "truncated": true,
+  "id": 1082,
+  "thinking": true,
+  "question": "James decided to walk to the store.  When he got halfway there he realized he forgot something at home and had to walk back.  If his home is 4 miles from the store and he walks 4 miles per hour how long did it take him to reach the store?",
+  "gold": "2",
+  "correct": false,
+  "peak_gpu_mib": 4180
+}

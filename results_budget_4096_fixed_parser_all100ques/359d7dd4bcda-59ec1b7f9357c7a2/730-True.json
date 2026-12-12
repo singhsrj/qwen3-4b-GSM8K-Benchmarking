@@ -1,0 +1,17 @@
+{
+  "answer": "Parker chews 4 pieces of gum per day. Over 30 days, he uses $4 \\times 30 = 120$ pieces of gum. Each pack contains 15 pieces, so the number of packs needed is $120 \\div 15 = 8$. Since 120 is exactly divisible by 15, no partial packs are required.\n\n#### 8",
+  "prediction": "8",
+  "seconds": 7.454942399999709,
+  "ttft": 0.0729047000004357,
+  "visible_s": 6.00245619999987,
+  "tokens": 450,
+  "thinking_chars": 1061,
+  "tps": 60.962648997794375,
+  "truncated": false,
+  "id": 730,
+  "thinking": true,
+  "question": "Parker chews 4 pieces of gum a day.  A pack of gum has 15 pieces of chewing gum per pack.  How many packs of gum will he need to last him 30 days?",
+  "gold": "8",
+  "correct": true,
+  "peak_gpu_mib": 4177
+}

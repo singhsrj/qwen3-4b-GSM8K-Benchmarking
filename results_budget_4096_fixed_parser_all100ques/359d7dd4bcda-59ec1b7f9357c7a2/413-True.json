@@ -1,0 +1,17 @@
+{
+  "answer": "To solve the problem, we begin by interpreting the key information provided:\n\n- Marcy makes **50,000 candles**.\n- The candles are **99% guaranteed not to explode**, which implies that **1% of the candles do explode**.\n- **5% of the more dangerous candles** also have a defect that causes them to **smell like wet dog**.\n\n---\n\n### Step 1: Determine the number of candles that explode\n\nSince 99% of the candles do **not** explode, the remaining 1% **do** explode.\n\n$$\n\\text{Number of exploding candles} = 50,000 \\times 0.01 = 500\n$$\n\nSo, **500 candles** explode.\n\n---\n\n### Step 2: Interpret \"more dangerous candles\"\n\nThe phrase \"more dangerous candles\" is critical here. Given that the problem states that Marcy's candles are **99% guaranteed not to explode**, it follows logically that the **more dangerous candles** are those that **do explode** (i.e., the 1% that explode).\n\nThis interpretation aligns with the context of the problem and avoids ambiguity.\n\nThus, the **more dangerous candles** = the **exploding candles** = **500 candles**.\n\n---\n\n### Step 3: Determine how many of these smell like wet dog\n\nWe are told that **5% of the more dangerous candles** (i.e., the 500 exploding ones) also have a defect that makes them smell like wet dog.\n\n$$\n\\text{Number of candles that both explode and smell like wet dog} = 500 \\times 0.05 = 25\n$$\n\n---\n\n### Final Answer\n\n#### 25",
+  "prediction": "25",
+  "seconds": 31.553415000000314,
+  "ttft": 0.21175480000056268,
+  "visible_s": 25.088213500001075,
+  "tokens": 1842,
+  "thinking_chars": 5802,
+  "tps": 58.77256278525791,
+  "truncated": false,
+  "id": 413,
+  "thinking": true,
+  "question": "Marcy makes homemade candles that she markets as 99% guaranteed not to explode. 5% of the more dangerous candles also have a defect that makes them smell like wet dog. If she makes 50000 candles, how many of them will both smell like wet dog and explode?",
+  "gold": "25",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

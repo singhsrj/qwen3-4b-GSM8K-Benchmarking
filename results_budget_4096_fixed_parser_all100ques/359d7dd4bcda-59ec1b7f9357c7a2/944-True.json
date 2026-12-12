@@ -1,0 +1,17 @@
+{
+  "answer": "Jen sells her root crops at the following prices:\n\n- **Yams**: 6 yams \u00d7 $1.5 each = $9  \n- **Sweet potatoes**: 10 sweet potatoes \u00d7 $2 each = $20  \n- **Carrots**: 4 carrots \u00d7 $1.25 each = $5  \n\nTotal earnings = $9 + $20 + $5 = $34  \n\n#### 34",
+  "prediction": "34",
+  "seconds": 30.354962499994144,
+  "ttft": 0.33436629999778233,
+  "visible_s": 28.77721119999478,
+  "tokens": 1767,
+  "thinking_chars": 5901,
+  "tps": 58.86001246952862,
+  "truncated": false,
+  "id": 944,
+  "thinking": true,
+  "question": "Jen is planning to sell her root crops. She has 6 yams which can be sold at $1.5 each, 10 sweet potatoes that cost $2 each, and 4 carrots which cost $1.25 each. If she sells everything, how much will she earn?",
+  "gold": "34",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

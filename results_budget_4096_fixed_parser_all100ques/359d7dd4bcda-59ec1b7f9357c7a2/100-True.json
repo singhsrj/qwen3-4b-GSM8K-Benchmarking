@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the total number of doorbell rings, we analyze the information provided about each of Jerome's four friends:\n\n---\n\n### Step 1: First Friend\nThe problem states:\n> \"The first friend pressed on the doorbell 20 times before Jerome opened.\"\n\nSo, **First friend = 20**\n\n---\n\n### Step 2: Second Friend\n> \"The second friend pressed on the doorbell 1/4 times more than Jerome's first friend.\"\n\nThis phrase is interpreted as:\n- The second friend pressed **20 + (1/4) \u00d7 20** = 20 + 5 = **25**\n\nThus, **Second friend = 25**\n\n---\n\n### Step 3: Fourth Friend\n> \"The fourth friend pressed on the doorbell 60 times\"\n\nSo, **Fourth friend = 60**\n\n---\n\n### Step 4: Third Friend\n> \"The third friend pressed on the doorbell 10 times more than the fourth friend.\"\n\nThis means:\n- Third friend = 60 + 10 = **70**\n\nSo, **Third friend = 70**\n\n---\n\n### Step 5: Total Doorbell Rings\n\nNow, summing up all the presses:\n\n$$\n\\text{Total} = \\text{First} + \\text{Second} + \\text{Third} + \\text{Fourth}\n= 20 + 25 + 70 + 60 = 175\n$$\n\n---\n\n#### Final Answer:\n####\n175",
+  "prediction": "175",
+  "seconds": 33.84753509999973,
+  "ttft": 0.12327100000038627,
+  "visible_s": 28.18269700000019,
+  "tokens": 1970,
+  "thinking_chars": 5352,
+  "tps": 58.416331474547405,
+  "truncated": false,
+  "id": 100,
+  "thinking": true,
+  "question": "Jerome had 4 friends who came to visit him on a certain day. The first friend pressed on the doorbell 20 times before Jerome opened, the second friend pressed on the doorbell 1/4 times more than Jerome's first friend. The third friend pressed on the doorbell 10 times more than the fourth friend. If the fourth friend pressed on the doorbell 60 times, how many doorbell rings did the doorbell make?",
+  "gold": "175",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

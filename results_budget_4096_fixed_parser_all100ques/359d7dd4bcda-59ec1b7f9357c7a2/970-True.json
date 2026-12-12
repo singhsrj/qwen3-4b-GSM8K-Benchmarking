@@ -1,0 +1,17 @@
+{
+  "answer": "Carlton's team has 13 players. Zeke's team has 7 more players than Carlton's, so Zeke's team has $13 + 7 = 20$ players. The total number of players in both teams combined is $13 + 20 = 33$.\n\n#### 33",
+  "prediction": "33",
+  "seconds": 5.833969199999046,
+  "ttft": 0.181640900000275,
+  "visible_s": 4.698000099999263,
+  "tokens": 346,
+  "thinking_chars": 861,
+  "tps": 61.21605516663506,
+  "truncated": false,
+  "id": 970,
+  "thinking": true,
+  "question": "Zeke's baseball team has 7 more players than Carlton's. If Carlton's team has 13 players, how many players are there in both teams combined?",
+  "gold": "33",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

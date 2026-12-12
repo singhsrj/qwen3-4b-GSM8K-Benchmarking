@@ -1,0 +1,17 @@
+{
+  "answer": "Joe has $50 to spend. The shirt costs $25 and the shorts cost $35, so the original total is $60. With a 30% discount, the discounted price is calculated as follows:  \n- Discount amount = 30% of $60 = $18  \n- Discounted total = $60 - $18 = $42  \n\nThe problem states that \"sales tax is included,\" meaning the $42 is the final price after discount and tax. Therefore, Joe spends $42, leaving him with:  \n$50 - $42 = $8  \n\n####8",
+  "prediction": "8",
+  "seconds": 32.21219090000068,
+  "ttft": 0.1616044000002148,
+  "visible_s": 29.859652000000096,
+  "tokens": 1890,
+  "thinking_chars": 6319,
+  "tps": 58.96976819670543,
+  "truncated": false,
+  "id": 608,
+  "thinking": true,
+  "question": "Joe has $50 to buy an outfit for his new field trip. There is a 30% off sale at the clothing store. The shirt he picks out has a price of $25. He also picks out a pair of shorts for $35. Assuming that sales tax is included, how much money will Joe have left after the purchase?",
+  "gold": "8",
+  "correct": true,
+  "peak_gpu_mib": 4303
+}

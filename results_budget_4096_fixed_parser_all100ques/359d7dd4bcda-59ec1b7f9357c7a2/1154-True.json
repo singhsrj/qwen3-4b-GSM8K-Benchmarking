@@ -1,0 +1,17 @@
+{
+  "answer": "Mason eats 4 carrots each on 5 weekdays (Monday to Friday):  \n$5 \\times 4 = 20$ carrots.  \n\nHe eats 5 carrots each on 2 weekend days (Saturday and Sunday):  \n$2 \\times 5 = 10$ carrots.  \n\nTotal carrots per week:  \n$20 + 10 = 30$  \n\n#### 30",
+  "prediction": "30",
+  "seconds": 8.290008399999351,
+  "ttft": 0.09330899999986286,
+  "visible_s": 6.875092199999926,
+  "tokens": 500,
+  "thinking_chars": 1436,
+  "tps": 61.00093258225732,
+  "truncated": false,
+  "id": 1154,
+  "thinking": true,
+  "question": "Mason likes eating carrots. If he eats 4 carrots each on weekdays and 5 carrots each on Saturday and Sunday, how many carrots does he eat a week?",
+  "gold": "30",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

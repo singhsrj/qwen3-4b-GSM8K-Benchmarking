@@ -1,0 +1,17 @@
+{
+  "answer": "Jordan has 2 children, each requiring 5 diaper changes per day. Total diaper changes per day = 2 \u00d7 5 = 10. Jordan's wife changes half of the diapers, so she changes 10 \u00f7 2 = 5. Therefore, Jordan changes the remaining half: 10 \u00f7 2 = 5.\n\n####5",
+  "prediction": "5",
+  "seconds": 6.678966800000126,
+  "ttft": 0.07068319999962114,
+  "visible_s": 5.44233609999992,
+  "tokens": 403,
+  "thinking_chars": 1203,
+  "tps": 60.9845601621009,
+  "truncated": false,
+  "id": 1214,
+  "thinking": true,
+  "question": "Jordan has 2 children who wear diapers.  Each child requires 5 diaper changes per day.  Jordan's wife changes half of the diapers.  How many diapers does Jordan change per day?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4197
+}

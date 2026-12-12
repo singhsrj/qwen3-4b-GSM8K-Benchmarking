@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. So Jean starts with 30 lollipops. She eats 2 of them. Hmm, so first I need to figure out how many lollipops she has left after eating. If she had 30 and eats 2, then it's 30 minus 2. Let me calculate that: 30 - 2 = 28. So she has 28 lollipops left.\n\nNow, she wants to package 2 lollipops in one bag. The question is how many bags she can fill. So each bag has 2 lollipops. To find the number of bags, I think we divide the remaining lollipops by 2. So 28 divided by 2. Let me do that division: 28 / 2 = 14. \n\nWait, let me make sure I didn't miss anything. So she starts with 30, eats 2, so 28 left. Each bag is 2 lollipops. So 28 divided by 2 is 14 bags. That seems right. I don't think there's any remainder here because 28 is exactly divisible by 2. So she can fill 14 bags. \n\nLet me check again. 14 bags times 2 lollipops per bag is 28 lollipops. Which matches the remaining amount after she ate 2. So yes, that's correct. So the answer should be 14.\n</think>\n\nJean starts with 30 lollipops. After eating 2, she has $30 - 2 = 28$ lollipops left. To package 2 lollipops per bag, she can fill $\\frac{28}{2} = 14$ bags.\n\n#### 14",
+  "prediction": "14",
+  "seconds": 6.5404177999998865,
+  "ttft": 0.10654720000002271,
+  "visible_s": 0.10654720000002271,
+  "tokens": 393,
+  "thinking_chars": 0,
+  "tps": 61.08459190130222,
+  "truncated": false,
+  "id": 55,
+  "thinking": false,
+  "question": "Jean has 30 lollipops. Jean eats 2 of the lollipops. With the remaining lollipops, Jean wants to package 2 lollipops in one bag. How many bags can Jean fill?",
+  "gold": "14",
+  "correct": true,
+  "peak_gpu_mib": 4177
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Total seats in the auditorium:  \n$ 4 \\text{ rows} \\times 18 \\text{ seats per row} = 72 \\text{ seats} $\n\nSeats occupied by administrators:  \n$ \\frac{1}{4} \\times 72 = 18 \\text{ seats} $\n\nRemaining seats after administrators:  \n$ 72 - 18 = 54 \\text{ seats} $\n\nSeats occupied by parents:  \n$ \\frac{1}{3} \\times 54 = 18 \\text{ seats} $\n\nSeats occupied by students:  \n$ 54 - 18 = 36 \\text{ seats} $\n\n#### 36",
+  "prediction": "36",
+  "seconds": 15.036459099999774,
+  "ttft": 0.05795990000024176,
+  "visible_s": 12.528816399999414,
+  "tokens": 900,
+  "thinking_chars": 2438,
+  "tps": 60.0869618569969,
+  "truncated": false,
+  "id": 618,
+  "thinking": true,
+  "question": "The school auditorium has 4 rows of seats. There are 18 seats in each row. One-fourth of the seats were occupied by the administrators. One-third of the remaining seats were occupied by the parents and the rest were occupied by the students. How many students were there in the school auditorium?",
+  "gold": "36",
+  "correct": true,
+  "peak_gpu_mib": 4196
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Sam's target is 120 crates. He was closed on Monday and Friday, so he sold on Tuesday, Wednesday, Thursday, and the weekend (Saturday and Sunday). \n\n- Weekend sales: 20 crates  \n- Tuesday: 15 crates  \n- Wednesday: 12 crates  \n- Thursday: 18 crates  \n\nTotal sales = 20 + 15 + 12 + 18 = 65 crates.  \n\nTarget - Total sales = 120 - 65 = 55.  \n\n####55",
+  "prediction": "55",
+  "seconds": 17.139368000003742,
+  "ttft": 0.1497878000009223,
+  "visible_s": 15.12583900000027,
+  "tokens": 1018,
+  "thinking_chars": 3002,
+  "tps": 59.919651161681934,
+  "truncated": false,
+  "id": 297,
+  "thinking": true,
+  "question": "Sam sells bread. He has a target of selling 120 crates of bread in a week. One week he was closed on Monday and Friday. Over the weekend he sold 20 crates. On Tuesday he sold 15 crates, on Wednesday 12 crates, and Thursday 18 crates. By how many crates was Sam off from his target for the week?",
+  "gold": "55",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

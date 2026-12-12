@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how high the bouncy ball goes on its **second bounce**, we begin by understanding the context and the sequence of events:\n\n---\n\n### Step 1: Determine the Initial Height\n\nNathan drops the ball from the **third-floor balcony** in a mall where **each story is 24 feet high**.\n\n- The first floor (ground level) = 24 ft  \n- The second floor = 48 ft  \n- The third floor = 72 ft  \n\nSo, the **initial height** from which the ball is dropped is **72 feet**.\n\n---\n\n### Step 2: Understand the Bounce Pattern\n\nThe problem states that the ball **bounces to 2/3 of its starting height with each bounce**. This means:\n\n- After the **first bounce**, it reaches $ \\frac{2}{3} \\times 72 = 48 $ feet.\n- After the **second bounce**, it reaches $ \\frac{2}{3} \\times 48 = 32 $ feet.\n\nThis pattern continues for subsequent bounces, but we are only interested in the **second bounce**.\n\n---\n\n### Step 3: Final Answer\n\nThus, the height the ball reaches on its **second bounce** is:\n\n#### 32",
+  "prediction": "32",
+  "seconds": 21.95113069999934,
+  "ttft": 0.35825389999990875,
+  "visible_s": 17.418844300000274,
+  "tokens": 1286,
+  "thinking_chars": 3649,
+  "tps": 59.55711550532915,
+  "truncated": false,
+  "id": 1089,
+  "thinking": true,
+  "question": "Nathan has a bouncy ball that bounces to 2/3rds of its starting height with each bounce. If he drops it from the third-floor balcony in the mall, where each story is 24 feet high, how high does the ball go on its second bounce?",
+  "gold": "32",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Josh buys a house for $80,000 and spends $50,000 on repairs. The problem states that the repairs increased the value of the house by 150%. \n\nFirst, we determine the new value of the house after repairs. An increase of 150% means the value becomes 250% of the original purchase price. \n\n- Original value: $80,000\n- New value after repairs: $80,000 \u00d7 2.5 = $200,000\n\nNext, we calculate the total cost for Josh:\n- Purchase price: $80,000\n- Repairs cost: $50,000\n- Total cost: $80,000 + $50,000 = $130,000\n\nThe profit is the difference between the new value and the total cost:\n- Profit = $200,000 - $130,000 = $70,000\n\nThus, the profit Josh made is:\n\n#### 70000",
+  "prediction": "70000",
+  "seconds": 63.701768900005845,
+  "ttft": 0.24776589999964926,
+  "visible_s": 59.087678900003084,
+  "tokens": 3583,
+  "thinking_chars": 10398,
+  "tps": 56.465926123058495,
+  "truncated": false,
+  "id": 2,
+  "thinking": true,
+  "question": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repairs.  This increased the value of the house by 150%.  How much profit did he make?",
+  "gold": "70000",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how many toys per hour the fifth worker produces, we start by analyzing the total number of toys that need to be produced and the production rates of the workers.\n\n---\n\n### Step 1: Understand the Total Order and Production Gap\n\n- The manufacturer has an order for **400 toys**.\n- After a **10-hour shift**, they still need **20 more toys** to complete the order.\n- Therefore, the number of toys produced in 10 hours is:\n\n$$\n400 - 20 = 380 \\text{ toys}\n$$\n\nThis means the five workers together produced **380 toys** in 10 hours.\n\n---\n\n### Step 2: Break Down Each Worker's Contribution\n\nLet\u2019s define:\n\n- 2 workers produce **6 toys per hour**\n- 2 workers produce **4 toys per hour**\n- 1 worker (the fifth) produces **x toys per hour**\n\nIn **one hour**, their combined production rate is:\n\n$$\n(2 \\times 6) + (2 \\times 4) + x = 12 + 8 + x = 20 + x \\text{ toys/hour}\n$$\n\nOver **10 hours**, the total production becomes:\n\n$$\n10 \\times (20 + x) = 200 + 10x \\text{ toys}\n$$\n\nWe know this equals **380 toys**:\n\n$$\n200 + 10x = 380\n$$\n\n---\n\n### Step 3: Solve for $ x $\n\n$$\n10x = 380 - 200 = 180 \\\\\nx = \\frac{180}{10} = 18\n$$\n\n---\n\n### Final Answer\n\n#### 18",
+  "prediction": "18",
+  "seconds": 21.448762399999396,
+  "ttft": 0.18766369999866583,
+  "visible_s": 14.968499099999462,
+  "tokens": 1265,
+  "thinking_chars": 2581,
+  "tps": 59.501044466753285,
+  "truncated": false,
+  "id": 1122,
+  "thinking": true,
+  "question": "A toy manufacturer receives an order for 400 toys. 5 workers are available to work on the order. 2 of the workers produce 6 toys an hour, and another 2 workers produce 4 toys an hour. They all work on the order during their 10-hour shift, and by the end of their shift the manufacturer still needs another 20 toys to be able to ship the order. How many toys per hour does the fifth worker produce?",
+  "gold": "18",
+  "correct": true,
+  "peak_gpu_mib": 4179
+}

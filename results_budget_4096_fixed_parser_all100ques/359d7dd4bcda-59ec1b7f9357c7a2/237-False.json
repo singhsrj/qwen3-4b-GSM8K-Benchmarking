@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's try to figure out this problem step by step. So, Johnny took his allowance of $20 and added an extra $10 to it. Hmm, first, I need to find out how much money he had initially after adding the extra $10. \n\nAlright, his allowance is $20, and he adds an extra $10. So that's 20 plus 10, right? Let me write that down. 20 + 10 = 30. So he started with $30. \n\nThen it says he invested this sum of money, which tripled in a year. Tripling means multiplying by 3. So if he had $30 and it tripled, that would be 30 times 3. Let me calculate that. 30 * 3 = 90. \n\nWait, let me make sure I didn't miss anything here. The problem says \"he took his allowance of $20 and added an extra $10 to it.\" So \"added an extra $10 to it\" refers to the allowance, so yes, 20 + 10 = 30. Then he invested that sum, which tripled in a year. So the sum he invested was $30, and it tripled, so 30 * 3 = 90. \n\nI think that's it. Let me check again. If the sum tripled, then starting amount times 3 is the result. Starting amount after adding the extra is 30, so 30*3=90. Yeah, that seems right. \n\nI don't see any tricks here. Maybe someone might think \"added an extra $10 to it\" means something else, but I think it's straightforward. His allowance is $20, he adds $10, so total $30. Invested that, tripled in a year. So after a year, he has $90. \n\nYeah, I think that's the answer.\n</think>\n\nJohnny started with his allowance of $20 and added an extra $10, resulting in a total of $30. This amount was then invested and tripled in a year. \n\nTo find the final amount:\n$$\n30 \\times 3 = 90\n$$\n\n#### 90",
+  "prediction": "90",
+  "seconds": 8.573991899999783,
+  "ttft": 0.10175750000053085,
+  "visible_s": 0.10175750000053085,
+  "tokens": 492,
+  "thinking_chars": 0,
+  "tps": 58.0727221564904,
+  "truncated": false,
+  "id": 237,
+  "thinking": false,
+  "question": "Johnny took his allowance of $20 and added an extra $10 to it.  He then invested this sum of money, which tripled in a year.  How much money did he have after a year?",
+  "gold": "90",
+  "correct": true,
+  "peak_gpu_mib": 4299
+}

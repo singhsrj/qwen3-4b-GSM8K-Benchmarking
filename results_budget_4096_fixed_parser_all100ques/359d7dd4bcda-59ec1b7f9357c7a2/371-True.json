@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how many **tennis shoes** were sold by the end of the sale, we must carefully interpret the problem and track the number of **individual shoes** (not pairs) at each step.\n\n---\n\n### Step 1: Friday\n- The store sold **14 pairs** of tennis shoes.\n- Since each pair consists of **2 shoes**, this means:\n  $$\n  14 \\text{ pairs} \\times 2 = 28 \\text{ shoes}\n  $$\n\n---\n\n### Step 2: Saturday\n- The next day (Saturday), they sold **double that number of shoes**.\n- That is, double the **number of shoes** sold on Friday:\n  $$\n  2 \\times 28 = 56 \\text{ shoes}\n  $$\n\n---\n\n### Step 3: Sunday\n- On the last day (Sunday), they sold **one-half the amount** that they did the day before (Saturday).\n  $$\n  \\frac{1}{2} \\times 56 = 28 \\text{ shoes}\n  $$\n- However, **six people returned their pairs** because they didn't fit.\n  - Each pair = 2 shoes\n  - So, 6 people returned: $6 \\times 2 = 12$ shoes\n- Therefore, the **net number of shoes sold on Sunday** is:\n  $$\n  28 - 12 = 16 \\text{ shoes}\n  $$\n\n---\n\n### Step 4: Total Shoes Sold by End of Sale\nNow, summing up the total number of **shoes** sold over the three days:\n\n$$\n\\text{Friday} + \\text{Saturday} + \\text{Sunday (net)} = 28 + 56 + 16 = 100\n$$\n\n---\n\n### Final Answer\n\n#### 100",
+  "prediction": "100",
+  "seconds": 72.82717559999583,
+  "ttft": 0.08381519999966258,
+  "visible_s": 65.1327792000011,
+  "tokens": 4044,
+  "thinking_chars": 13930,
+  "tps": 55.594376609559625,
+  "truncated": false,
+  "id": 371,
+  "thinking": true,
+  "question": "A shoe store was having a weekend sale on a brand of popular tennis shoes. On Friday the store sold 14 pairs of tennis shoes. The next day they sold double that number of shoes. On the last day of the sale they sold one-half the amount that they did the day before, but six people returned their pairs because they didn't fit. How many tennis shoes were sold by the end of the sale?",
+  "gold": "50",
+  "correct": false,
+  "peak_gpu_mib": 4062
+}

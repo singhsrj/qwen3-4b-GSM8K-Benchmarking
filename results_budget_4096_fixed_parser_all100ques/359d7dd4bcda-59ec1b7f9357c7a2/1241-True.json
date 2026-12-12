@@ -1,0 +1,17 @@
+{
+  "answer": "Rose bought five dozens of eggs, which equals $5 \\times 12 = 60$ eggs. The cost for five dozens is $5 \\times \\$2.40 = \\$12.00$.\n\nShe sells the eggs at $\\$1$ per 3 eggs. For 60 eggs, the number of sets of 3 eggs is $60 \\div 3 = 20$. Therefore, the total selling price is $20 \\times \\$1 = \\$20.00$.\n\nProfit is calculated as selling price minus cost price: $\\$20.00 - \\$12.00 = \\$8.00$.\n\n#### 8",
+  "prediction": "8",
+  "seconds": 17.71352620000107,
+  "ttft": 0.4825997999996616,
+  "visible_s": 14.287795100000949,
+  "tokens": 759,
+  "thinking_chars": 1755,
+  "tps": 43.8686432948715,
+  "truncated": false,
+  "id": 1241,
+  "thinking": true,
+  "question": "Rose bought five dozens of eggs for $2.40 a dozen. She will sell it for $1 for 3 eggs. How much will be Rose's profit?",
+  "gold": "8",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

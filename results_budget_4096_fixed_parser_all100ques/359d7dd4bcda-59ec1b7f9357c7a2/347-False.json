@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. Davos bought 2 shirts, each costs $30. He got a 40% discount. I need to find out how much he paid. Hmm. First, maybe I should figure out the total cost before discount. Since each shirt is $30, two shirts would be 2 times 30, which is $60. Then, he has a 40% discount on that total, right? Wait, or is the discount applied per shirt? But the problem says \"bought them with a 40% discount,\" so probably the discount is on the total. Let me check.\n\nIf it's a 40% discount on each shirt, the calculation would be the same as 40% discount on total. Let's think. Total price before discount: 2 shirts * $30 = $60. Then, 40% discount means he pays 60% of the original price. Because 100% - 40% = 60%. So 60% of 60 is... 0.6 * 60 = $36. Wait, is that right?\n\nWait, let me verify. If each shirt is $30, 40% discount on one shirt would be 0.4 * 30 = $12 discount per shirt. So each shirt costs 30 - 12 = $18. Then two shirts would be 18 * 2 = $36. Oh, same answer. So either way, whether you apply the discount to the total or per shirt, it's the same. Because the discount is percentage, so it's multiplicative.\n\nSo the total he paid is $36. Let me make sure. Original total: $60. 40% discount: 60 * 0.4 = $24 discount. So he pays 60 - 24 = $36. Yep, that's correct. So the answer should be 36.\n</think>\n\nDavos bought 2 shirts at $30 each, so the total original cost is $60. With a 40% discount, he pays 60% of the original price: $60 \\times 0.6 = 36$. \n\n#### 36",
+  "prediction": "36",
+  "seconds": 8.193270899995696,
+  "ttft": 0.0621199000015622,
+  "visible_s": 0.0621199000015622,
+  "tokens": 493,
+  "thinking_chars": 0,
+  "tps": 60.62938217921677,
+  "truncated": false,
+  "id": 347,
+  "thinking": false,
+  "question": "Davos bought 2 shirts from the mall that cost $30 each. If he bought them with a 40% discount, how much did Davos pay for the 2 shirts?",
+  "gold": "36",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Valerie earns $5000 per month, which is half of her brother's earnings. Therefore, her brother earns $10,000 per month. Their combined salary is $5000 + $10,000 = $15,000. Their mother earns twice their combined salary, so she earns $30,000. The total amount they all have together is $5000 + $10,000 + $30,000 = $45,000.\n\n####\n45000",
+  "prediction": "45000",
+  "seconds": 13.317604099999699,
+  "ttft": 0.3788800000002084,
+  "visible_s": 11.196543299999576,
+  "tokens": 769,
+  "thinking_chars": 1765,
+  "tps": 59.43509301398834,
+  "truncated": false,
+  "id": 1132,
+  "thinking": true,
+  "question": "Valerie earns $5000 per month, 1/2 of what her brother earns. If their mother earns twice their combined salary, what's the total amount of money they all have together?",
+  "gold": "45000",
+  "correct": true,
+  "peak_gpu_mib": 4260
+}

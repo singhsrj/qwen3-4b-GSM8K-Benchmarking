@@ -1,0 +1,17 @@
+{
+  "answer": "When Marcus wakes up, the house is initially at 40 degrees. He spends 3 hours baking, and the oven raises the temperature by 5 degrees per hour. So, over 3 hours:\n\n$$\n\\text{Temperature increase from baking} = 3 \\times 5 = 15 \\text{ degrees}\n$$\n\nThis brings the house's temperature to:\n\n$$\n40 + 15 = 55 \\text{ degrees}\n$$\n\nNext, Marcus opens a window for 30 minutes. The house cools down by 2 degrees for every 10 minutes the window is open. Since 30 minutes equals 3 intervals of 10 minutes:\n\n$$\n\\text{Total cooling} = 3 \\times 2 = 6 \\text{ degrees}\n$$\n\nSubtracting this from the current temperature:\n\n$$\n55 - 6 = 49 \\text{ degrees}\n$$\n\n#### 49",
+  "prediction": "49",
+  "seconds": 19.140390099999422,
+  "ttft": 0.12032779999935883,
+  "visible_s": 15.711360799999966,
+  "tokens": 1134,
+  "thinking_chars": 3159,
+  "tps": 59.62367993882421,
+  "truncated": false,
+  "id": 442,
+  "thinking": true,
+  "question": "When Marcus wakes up, his house is 40 degrees. He spends 3 hours baking, and every hour the oven is on it raises the house's temperature by 5 degrees. Then Marcus opens a window for 30 minutes, and the house cools down 2 degrees for every 10 minutes the window is open. What is the house's final temperature?",
+  "gold": "49",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

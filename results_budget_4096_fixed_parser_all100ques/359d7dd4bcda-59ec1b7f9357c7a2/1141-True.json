@@ -1,0 +1,17 @@
+{
+  "answer": "Chester eats 3 eggs a day for 30 days: $3 \\times 30 = 90$ eggs.  \nThen he eats 5 eggs a day for the next 30 days: $5 \\times 30 = 150$ eggs.  \nTotal eggs over 60 days: $90 + 150 = 240$ eggs.  \nConvert to dozens: $\\frac{240}{12} = 20$.  \n\n####20",
+  "prediction": "20",
+  "seconds": 9.879418099999384,
+  "ttft": 0.07914739999978337,
+  "visible_s": 8.051985899999636,
+  "tokens": 595,
+  "thinking_chars": 1420,
+  "tps": 60.71494242692829,
+  "truncated": false,
+  "id": 1141,
+  "thinking": true,
+  "question": "If Chester eats 3 eggs a day for 30 days and then increases it to 5 eggs a day for 30 days, how many dozens of eggs will Chester need for 60 days?",
+  "gold": "20",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

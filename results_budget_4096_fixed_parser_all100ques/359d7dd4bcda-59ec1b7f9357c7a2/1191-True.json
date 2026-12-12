@@ -1,0 +1,17 @@
+{
+  "answer": "May's hair started at 10 inches and ended at 8 inches, so she cut off $10 - 8 = 2$ inches of hair. The cost for the haircut is $30 per inch, so $2 \\times 30 = 60$ dollars. Adding the $40 color cost gives a total of $60 + 40 = 100$.\n\n#### 100",
+  "prediction": "100",
+  "seconds": 7.487279499999204,
+  "ttft": 0.17585009999856993,
+  "visible_s": 5.96594019999975,
+  "tokens": 445,
+  "thinking_chars": 1128,
+  "tps": 60.864680581472435,
+  "truncated": false,
+  "id": 1191,
+  "thinking": true,
+  "question": "May is getting her hair cut and colored. It costs $40 for the color and $30 per inch of haircut. If her hair started at 10 inches and ended at 8, how much did her cut and color cost?",
+  "gold": "100",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

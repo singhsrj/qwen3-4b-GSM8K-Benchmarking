@@ -1,0 +1,17 @@
+{
+  "answer": "Anna had a total budget of $16. She had already spent $4, so she had $12 left before buying the two books. After purchasing the two books, she has $2 remaining. Let $x$ be the cost of each book. The total amount spent on the two books is $2x$. \n\nThe equation based on the remaining money is:\n$$\n12 - 2x = 2\n$$\n\nSolving for $x$:\n$$\n2x = 10 \\quad \\Rightarrow \\quad x = 5\n$$\n\nEach book costs $5.\n\n####\n5",
+  "prediction": "5",
+  "seconds": 17.118418400001246,
+  "ttft": 0.10357849999854807,
+  "visible_s": 14.965753500000574,
+  "tokens": 1020,
+  "thinking_chars": 2891,
+  "tps": 59.948796674840075,
+  "truncated": false,
+  "id": 1115,
+  "thinking": true,
+  "question": "Anna is trying to buy books for her local library. She had a budget of $16, and she has already spent $4. She also bought 2 books today, and both books cost her the same amount of money. If Anna has $2 left in her budget, how much did each of the books cost?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

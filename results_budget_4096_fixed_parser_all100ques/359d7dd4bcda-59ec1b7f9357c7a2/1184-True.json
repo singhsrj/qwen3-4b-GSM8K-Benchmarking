@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the cost of Ali's coal order, we start by calculating how many 50 kg bags are needed to deliver 850 kg of coal. \n\n$$\n\\text{Number of bags} = \\frac{850 \\text{ kg}}{50 \\text{ kg/bag}} = 17 \\text{ bags}\n$$\n\nEach bag costs $18, so the total cost is:\n\n$$\n\\text{Total cost} = 17 \\text{ bags} \\times 18 \\text{ dollars/bag} = 306 \\text{ dollars}\n$$\n\n#### 306",
+  "prediction": "306",
+  "seconds": 8.277642499997455,
+  "ttft": 0.19849750000139466,
+  "visible_s": 6.045994000000064,
+  "tokens": 493,
+  "thinking_chars": 966,
+  "tps": 61.01709431646188,
+  "truncated": false,
+  "id": 1184,
+  "thinking": true,
+  "question": "To heat during the winter, Ali ordered 850 kilos of coal. The coal is delivered in 50 kg bags, costing $18 per unit. How much does his order cost?",
+  "gold": "306",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

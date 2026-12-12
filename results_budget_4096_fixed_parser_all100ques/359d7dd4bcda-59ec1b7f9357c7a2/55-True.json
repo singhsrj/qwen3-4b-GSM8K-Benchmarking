@@ -1,0 +1,17 @@
+{
+  "answer": "Jean starts with 30 lollipops. After eating 2, she has $30 - 2 = 28$ lollipops remaining. To package 2 lollipops per bag, she can fill $\\frac{28}{2} = 14$ bags.\n\n####14",
+  "prediction": "14",
+  "seconds": 5.865769399999408,
+  "ttft": 0.11009259999991627,
+  "visible_s": 4.757840100000067,
+  "tokens": 351,
+  "thinking_chars": 808,
+  "tps": 60.98849315677831,
+  "truncated": false,
+  "id": 55,
+  "thinking": true,
+  "question": "Jean has 30 lollipops. Jean eats 2 of the lollipops. With the remaining lollipops, Jean wants to package 2 lollipops in one bag. How many bags can Jean fill?",
+  "gold": "14",
+  "correct": true,
+  "peak_gpu_mib": 4177
+}

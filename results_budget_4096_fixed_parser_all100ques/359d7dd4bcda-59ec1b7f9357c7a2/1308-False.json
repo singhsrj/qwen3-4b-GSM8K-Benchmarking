@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem says there are 10 eggs in a basket. Then there's a second basket with twice as many eggs. I need to find how many eggs are in both baskets together.\n\nFirst, let's break it down. The first basket has 10 eggs. The second basket has twice as many as the first one. So twice of 1. Wait, no, twice as many as the first basket. So if the first basket is 10, then the second basket is 2 times 10. Let me make sure.\n\n\"Twice as many eggs in a second basket\" \u2013 so the second basket has twice the number of the first basket. So first basket: 10 eggs. Second basket: 2 * 10 = 20 eggs. Then both together would be 10 + 20 = 30.\n\nWait, is there any chance that \"twice as many eggs in a second basket\" could be misinterpreted? Like, maybe the second basket has twice as many as the first basket has, which is what I thought. So yes, 10 and 20, total 30.\n\nLet me check again. If first basket is 10, second is twice that, so 20. Together, 10 + 20 = 30. Yeah, that seems right.\n\nSo the answer should be 30.\n</think>\n\nFirst, the first basket contains 10 eggs.  \nThe second basket has twice as many eggs as the first basket, so it contains $2 \\times 10 = 20$ eggs.  \nAdding both baskets together: $10 + 20 = 30$.  \n\n#### 30",
+  "prediction": "30",
+  "seconds": 6.06740439999885,
+  "ttft": 0.094314599999052,
+  "visible_s": 0.094314599999052,
+  "tokens": 365,
+  "thinking_chars": 0,
+  "tps": 61.100771409794,
+  "truncated": false,
+  "id": 1308,
+  "thinking": false,
+  "question": "If there are 10 eggs in a basket, and there are twice as many eggs in a second basket, how many eggs are in both baskets put together?",
+  "gold": "30",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

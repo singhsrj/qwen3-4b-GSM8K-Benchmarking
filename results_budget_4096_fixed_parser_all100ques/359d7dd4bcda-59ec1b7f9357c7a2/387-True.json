@@ -1,0 +1,17 @@
+{
+  "answer": "#### 36",
+  "prediction": "36",
+  "seconds": 4.880180500003917,
+  "ttft": 0.06388159999914933,
+  "visible_s": 4.81350879999809,
+  "tokens": 293,
+  "thinking_chars": 872,
+  "tps": 60.838478822084,
+  "truncated": false,
+  "id": 387,
+  "thinking": true,
+  "question": "An eraser costs $2 and a pencil costs $3. How much do 6 erasers and 8 pencils cost?",
+  "gold": "36",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

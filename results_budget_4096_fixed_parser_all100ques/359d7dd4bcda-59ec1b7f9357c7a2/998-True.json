@@ -1,0 +1,17 @@
+{
+  "answer": "Dylan attended a wedding with 100 guests, each bringing 15 cookies. The total number of cookies is $100 \\times 15 = 1500$. The bride gave half of these cookies to the church, which is $1500 \\div 2 = 750$ cookies. Each person in the church received 15 cookies, so the number of people is $750 \\div 15 = 50$.\n\n#### 50",
+  "prediction": "50",
+  "seconds": 7.324357099998451,
+  "ttft": 0.10521779999908176,
+  "visible_s": 5.5537344999993365,
+  "tokens": 440,
+  "thinking_chars": 1082,
+  "tps": 60.95043898168439,
+  "truncated": false,
+  "id": 998,
+  "thinking": true,
+  "question": "Dylan attended a wedding where there were 100 guests in the reception. Each guest brought a plate of 15 cookies. The bride decided to give 1/2 of the cookies to the church next door as a thank you for helping in the wedding reception. If each person in the church next door got 15 cookies, how many people were in the church next door?",
+  "gold": "50",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

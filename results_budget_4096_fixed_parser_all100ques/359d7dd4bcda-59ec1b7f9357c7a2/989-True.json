@@ -1,0 +1,17 @@
+{
+  "answer": "Emily can peel 6 shrimp per minute, so the time to peel 90 shrimp is $ \\frac{90}{6} = 15 $ minutes.  \nShe saut\u00e9s 30 shrimp in 10 minutes, so her saut\u00e9ing rate is $ \\frac{30}{10} = 3 $ shrimp per minute. The time to saut\u00e9 90 shrimp is $ \\frac{90}{3} = 30 $ minutes.  \nSince peeling must be done before saut\u00e9ing, the total time is $ 15 + 30 = 45 $ minutes.  \n\n####45",
+  "prediction": "45",
+  "seconds": 18.525644699999248,
+  "ttft": 0.1082788999992772,
+  "visible_s": 16.144877000000633,
+  "tokens": 1104,
+  "thinking_chars": 3333,
+  "tps": 59.94384825171378,
+  "truncated": false,
+  "id": 989,
+  "thinking": true,
+  "question": "Emily can peel 6 shrimp a minute and saute 30 shrimp in 10 minutes. How long will it take her to peel and cook 90 shrimp?",
+  "gold": "45",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

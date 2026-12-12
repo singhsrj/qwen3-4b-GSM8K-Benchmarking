@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's try to figure out this problem step by step. So, first, there are 100 guests at the wedding, and each guest brought a plate of 15 cookies. That means the total number of cookies brought by all guests is 100 times 15. Let me calculate that first. 100 guests * 15 cookies each = 1500 cookies total. \n\nThen, the bride decided to give half of these cookies to the church next door. So, half of 1500 cookies is 750 cookies. Because 1500 divided by 2 is 750. \n\nNow, the problem says each person in the church next door got 15 cookies. We need to find out how many people that is. So, if the church got 750 cookies total, and each person got 15 cookies, then the number of people would be 750 divided by 15. Let me do that division. 750 / 15 = 50. \n\nWait, let me check again to make sure I didn't make a mistake. Total cookies: 100 guests * 15 = 1500. Half of that is 750. Each person gets 15 cookies, so 750 / 15 = 50. Yeah, that seems right. So the number of people in the church next door is 50.\n</think>\n\nDylan attended a wedding with 100 guests, each bringing 15 cookies. The total number of cookies is $100 \\times 15 = 1500$. The bride gave half of these cookies to the church, so $1500 \\div 2 = 750$ cookies were given to the church. Each person in the church received 15 cookies, so the number of people is $750 \\div 15 = 50$.\n\n#### 50",
+  "prediction": "50",
+  "seconds": 7.132855500000005,
+  "ttft": 0.09255959999973129,
+  "visible_s": 0.09255959999973129,
+  "tokens": 429,
+  "thinking_chars": 0,
+  "tps": 60.93560441798757,
+  "truncated": false,
+  "id": 998,
+  "thinking": false,
+  "question": "Dylan attended a wedding where there were 100 guests in the reception. Each guest brought a plate of 15 cookies. The bride decided to give 1/2 of the cookies to the church next door as a thank you for helping in the wedding reception. If each person in the church next door got 15 cookies, how many people were in the church next door?",
+  "gold": "50",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

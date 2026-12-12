@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's try to figure out how much each book cost. So, Anna had a budget of $16. She already spent $4, and now she has $2 left. Wait, but she bought 2 books today, both costing the same amount. Hmm, let me break this down step by step.\n\nFirst, let's see how much money she has left after her initial spending. Wait, the problem says she had a budget of $16, she already spent $4, and now she has $2 left. Wait, maybe I need to check the timeline here. Let me read again.\n\n\"Anna is trying to buy books for her local library. She had a budget of $16, and she has already spent $4. She also bought 2 books today, and both books cost her the same amount of money. If Anna has $2 left in her budget, how much did each of the books cost?\"\n\nWait, so \"she has already spent $4\" \u2013 so before buying the 2 books today, she spent $4? Then she bought 2 books today, and now she has $2 left in her budget? Wait, the problem says \"has $2 left in her budget\". So total budget is $16. She spent $4 already, then bought 2 books today, and now has $2 left. So total spent so far is $4 + cost of 2 books. And the remaining is $2. So total spent + remaining = total budget.\n\nLet me write equations. Let the cost of each book be x dollars.\n\nTotal budget: $16\n\nAmount spent already: $4\n\nAmount spent on 2 books: 2x\n\nRemaining amount: $2\n\nSo, total spent (already + books) + remaining = total budget?\n\nWait, no. Wait, the budget is $1. So she started with $16. She spent $4 already, then spent 2x on books today, and now has $2 left. So total spent is 4 + 2x, and remaining is 2. So:\n\nTotal budget = total spent + remaining\n\nSo 16 = (4 + 2x) + 2\n\nWait, that's a good way to think about it. So:\n\n16 = 4 + 2x + 2\n\nLet me check. If she had $16, spent $4, then spent 2x, and now has $2 left. So yes, 16 - (4 + 2x) = 2. Which is equivalent to 16 = 4 + 2x + 2.\n\nSo solving for x.\n\n16 = 4 + 2 + 2x\n\n16 = 6 + 2x\n\nSubtract 6 from both sides: 10 = 2x\n\nSo x = 5.\n\nWait, so each book costs $5.\n\nLet me verify. If each book is $5, then 2 books cost $10. She already spent $4, so total spent is $14. She started with $16, so 16 - 14 = $2 left. Which matches the problem statement. Yes, that works.\n\nSo the answer is 5.\n</think>\n\nAnna had a total budget of $16. She had already spent $4 and now has $2 left after buying 2 books at the same price. Let the cost of each book be $x$. The total amount spent is $4 + 2x$, and the remaining amount is $2. The equation is:\n\n$$\n16 = (4 + 2x) + 2\n$$\n\nSolving for $x$:\n\n$$\n16 = 6 + 2x \\\\\n2x = 10 \\\\\nx = 5\n$$\n\nEach book costs $5.\n\n#### 5",
+  "prediction": "5",
+  "seconds": 13.546352699995623,
+  "ttft": 0.14218450000043958,
+  "visible_s": 0.14218450000043958,
+  "tokens": 808,
+  "thinking_chars": 0,
+  "tps": 60.28166908303151,
+  "truncated": false,
+  "id": 1115,
+  "thinking": false,
+  "question": "Anna is trying to buy books for her local library. She had a budget of $16, and she has already spent $4. She also bought 2 books today, and both books cost her the same amount of money. If Anna has $2 left in her budget, how much did each of the books cost?",
+  "gold": "5",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

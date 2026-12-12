@@ -1,0 +1,17 @@
+{
+  "answer": "Carol currently has 20 signatures, and Jennifer has 44. Together, they have $20 + 44 = 64$ signatures. Their goal is to reach 100 signatures by the end of summer. \n\nThe number of additional signatures they need is:\n$$\n100 - 64 = 36\n$$\n\n#### 36",
+  "prediction": "36",
+  "seconds": 9.936552699999083,
+  "ttft": 0.12962029999835067,
+  "visible_s": 8.61246669999855,
+  "tokens": 592,
+  "thinking_chars": 1923,
+  "tps": 60.36678122079171,
+  "truncated": false,
+  "id": 677,
+  "thinking": true,
+  "question": "Carol and Jennifer are sisters from Los Angeles who love collecting signatures from celebrities. During their summer break from school, the sisters spend every afternoon collecting signatures. After five weeks, Carol and Jennifer compare their autograph books, counting up the number of signatures each sister has collected. Carol has 20 signatures in her book, and Jennifer has 44. The sisters have three more weeks of summer vacation, and they decide they want to reach 100 signatures between them by the end of the summer. How many signatures do the sisters need to collect to reach their goal?",
+  "gold": "36",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

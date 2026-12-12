@@ -1,0 +1,17 @@
+{
+  "answer": "The problem describes a scenario where the angle of elevation from Sahir's house entrance to the tip of the pyramid is initially 32 degrees. The sun starts at this same position (i.e., the tip of the pyramid) and moves upward at a rate of 5 degrees per hour relative to the ground. After 10 hours, the total angle of elevation from the ground to the sun is calculated as:\n\n$$\n\\text{Initial angle} + (\\text{Rate} \\times \\text{Time}) = 32^\\circ + (5^\\circ/\\text{hour} \\times 10\\ \\text{hours}) = 32^\\circ + 50^\\circ = 82^\\circ\n$$\n\n#### 82",
+  "prediction": "82",
+  "seconds": 23.973599099999774,
+  "ttft": 0.12766569999985222,
+  "visible_s": 21.243723800000225,
+  "tokens": 1411,
+  "thinking_chars": 4916,
+  "tps": 59.17125271832357,
+  "truncated": false,
+  "id": 562,
+  "thinking": true,
+  "question": "The great pyramids sit at an angle of 32 degrees from the ground when you stand at the entrance of Sahir's house. The sun is moving at 5 degrees an hour straight upward from the pyramid relative to Sahir's house. If the sun starts at the tip of the pyramid and moves for 10 hours, how many degrees will there be from the ground to the sun?",
+  "gold": "82",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is about James buying shoes. He buys 2 pairs of shoes a month, and he spends $2640 each year on shoes. We need to find out how much he pays on average for each pair of shoes.\n\nFirst, I need to figure out how many pairs of shoes he buys in a year. Since he buys 2 pairs a month, then in a year (which has 12 months), he buys 2 pairs/month * 12 months. Let me calculate that. 2 times 12 is 24. So he buys 24 pairs of shoes each year.\n\nThen, the total amount he spends each year is $2640. To find the average cost per pair, we divide the total cost by the number of pairs. So that's $2640 divided by 24 pairs.\n\nLet me do that division. 2640 divided by 24. Let's see, 24 times 100 is 2400, so 2640 minus 2400 is 240. Then 240 divided by 24 is 10. So 100 + 10 = 110. So 24 times 110 is 2640. Let me check: 24*100=2400, 24*10=240, so 2400+240=2640. Yep, that's right.\n\nSo the average cost per pair is $110.\n\nWait, let me make sure I didn't make a mistake. Let's go through again. He buys 2 pairs a month, so 2*12=24 pairs a year. Total cost is $2640. So per pair is 2640/24. Let's compute that division step by step. 2640 divided by 24. 24 goes into 26 once (24), remainder 2. Bring down the 4, making 24. 24 goes into 24 once. So that's 110. Yep, 24*110=2640. So that's correct.\n\nSo the answer is 110.\n</think>\n\nJames buys 2 pairs of shoes per month, so in a year (12 months), he buys $2 \\times 12 = 24$ pairs of shoes. He spends $2640 each year on shoes. To find the average cost per pair, divide the total annual cost by the number of pairs:  \n$$\n\\frac{2640}{24} = 110\n$$\n\n#### 110",
+  "prediction": "110",
+  "seconds": 10.031680799998867,
+  "ttft": 0.0756656000012299,
+  "visible_s": 0.0756656000012299,
+  "tokens": 600,
+  "thinking_chars": 0,
+  "tps": 60.267103804059595,
+  "truncated": false,
+  "id": 851,
+  "thinking": false,
+  "question": "James buys 2 pairs of shoes a month.  He spends $2640 on shoes each year.  How much does he pay on average for each pair of shoes?",
+  "gold": "110",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

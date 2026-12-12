@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the total number of legs in the pet store, we calculate the contribution of each type of pet:\n\n- **Dogs**: There are 5 dogs, and each dog has 4 legs.  \n  $ 5 \\times 4 = 20 $ legs\n\n- **Cats**: There are 2 cats, and each cat has 4 legs.  \n  $ 2 \\times 4 = 8 $ legs\n\n- **Birds**: There are 10 birds, and each bird has 2 legs.  \n  $ 10 \\times 2 = 20 $ legs\n\nAdding all these together gives the total number of legs:  \n$ 20 + 8 + 20 = 48 $\n\n#### 48",
+  "prediction": "48",
+  "seconds": 9.711072400000376,
+  "ttft": 0.07496050000008836,
+  "visible_s": 7.064543600000434,
+  "tokens": 592,
+  "thinking_chars": 1345,
+  "tps": 61.43626148725773,
+  "truncated": false,
+  "id": 599,
+  "thinking": true,
+  "question": "A pet store currently has 5 dogs, 2 cats, and 10 birds. How many legs in total do the pets in the store have?",
+  "gold": "48",
+  "correct": true,
+  "peak_gpu_mib": 4197
+}

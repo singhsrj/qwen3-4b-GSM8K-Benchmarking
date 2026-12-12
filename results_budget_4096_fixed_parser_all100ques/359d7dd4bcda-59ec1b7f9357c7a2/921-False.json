@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is about how many days a loaf of bread will last for Abby and Josh. The loaf has 24 slices. Abby eats 2 slices a day. Josh can eat twice as much as Abby. Hmm, so first I need to figure out how much Josh eats per day.\n\nWait, \"twice as much\" as Abby. So Abby is 2 slices a day, so Josh would be 2 times that. Let me calculate that. 2 slices per day for Abby, so Josh eats 2 * 2 = 4 slices a day. Right? Because \"twice as much\" means two times the amount Abby eats.\n\nSo together, Abby and Josh eat 2 + 4 = 6 slices per day. The loaf has 24 slices. So the number of days the bread will last is total slices divided by slices per day. So 24 divided by 6. Let me do that division. 24 / 6 = 4. So it should last 4 days.\n\nWait, let me check again. Maybe I made a mistake. Let's verify. If they eat 6 slices a day, then after 1 day: 24 - 6 = 18 left. Day 2: 18 - 6 = 12. Day 3: 12 -6 =6. Day4: 6 -6=0. So yes, after 4 days, it's gone. So the answer is 4 days. So the numeric answer is 4.\n</think>\n\nAbby eats 2 slices per day, so Josh eats 2 * 2 = 4 slices per day. Together, they eat 2 + 4 = 6 slices per day. The loaf has 24 slices, so the number of days is 24 / 6 = 4.\n\n####\n4",
+  "prediction": "4",
+  "seconds": 6.6264504000009765,
+  "ttft": 0.14720210000086809,
+  "visible_s": 0.14720210000086809,
+  "tokens": 395,
+  "thinking_chars": 0,
+  "tps": 60.96589737479302,
+  "truncated": false,
+  "id": 921,
+  "thinking": false,
+  "question": "A loaf of bread has 24 slices. If Abby can eat 2 slices a day while Josh can eat twice as much, how many days will the loaf of bread last?",
+  "gold": "4",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

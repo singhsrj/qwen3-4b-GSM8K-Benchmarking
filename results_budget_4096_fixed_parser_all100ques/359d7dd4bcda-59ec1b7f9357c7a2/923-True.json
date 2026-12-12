@@ -1,0 +1,17 @@
+{
+  "answer": "Lana has 27 cups of tea, which she divides into 3 rows. Since the total number of cups is 27 and there are 3 rows, each row contains $ \\frac{27}{3} = 9 $ cups.\n\nIn each row, she creates equal amounts of chamomile and mint tea. Let $ x $ be the number of cups of mint tea in each row (and also the number of chamomile tea cups). Therefore, the total number of cups used for chamomile and mint in one row is $ 2x $. The remaining cups in each row (which are used for cinnamon tea) are $ 9 - 2x $.\n\nSince there are 3 rows, the total remaining cups (used for cinnamon tea) is:\n$$\n3 \\times (9 - 2x) = 15\n$$\n\nSolving this equation:\n$$\n27 - 6x = 15 \\\\\n6x = 12 \\\\\nx = 2\n$$\n\nThus, each row contains **2** cups of mint tea.\n\n#### 2",
+  "prediction": "2",
+  "seconds": 38.57269599999927,
+  "ttft": 0.36734310000065307,
+  "visible_s": 34.4472607000007,
+  "tokens": 2221,
+  "thinking_chars": 6682,
+  "tps": 58.132833078623754,
+  "truncated": false,
+  "id": 923,
+  "thinking": true,
+  "question": "Lana is brewing cups of tea for her friends. She has 27 cups, and she divides these into 3 rows. In each row, she creates equal amounts of chamomile and mint tea cups. She then uses the remaining cups to brew a total of 15 cups of cinnamon tea. How many cups of mint tea are in each row?",
+  "gold": "2",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

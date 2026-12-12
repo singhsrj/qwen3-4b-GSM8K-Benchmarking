@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is about Marin and his neighbor Nancy eating apples. Each of them eats 4 apples a day. We need to find out how many apples they eat in 30 days.\n\nFirst, I need to figure out how many people there are. The problem says \"Marin and his neighbor Nancy,\" so that's two people. Each eats 4 apples a day. So per day, together they eat 4 apples (Marin) plus 4 apples (Nancy) which is 8 apples per day.\n\nThen, over 30 days, we need to multiply the daily amount by the number of days. So that's 8 apples/day * 30 days. Let me calculate that. 8 times 30 is 240. So they eat 240 apples in 30 days.\n\nWait, let me double-check. If each eats 4 apples a day, two people would eat 4*2 = 8 apples per day. Then 8*30 = 240. Yeah, that seems right. I don't think I made a mistake here. So the answer should be 240.\n</think>\n\nMarin and Nancy each eat 4 apples a day, so together they eat $4 + 4 = 8$ apples per day. Over 30 days, they eat $8 \\times 30 = 240$ apples.\n\n#### 240",
+  "prediction": "240",
+  "seconds": 5.060327299999699,
+  "ttft": 0.08167070000126841,
+  "visible_s": 0.08167070000126841,
+  "tokens": 306,
+  "thinking_chars": 0,
+  "tps": 61.46408659446176,
+  "truncated": false,
+  "id": 454,
+  "thinking": false,
+  "question": "Marin and his neighbor Nancy each eat 4 apples a day. How many apples do they eat in 30 days?",
+  "gold": "150",
+  "correct": false,
+  "peak_gpu_mib": 4180
+}

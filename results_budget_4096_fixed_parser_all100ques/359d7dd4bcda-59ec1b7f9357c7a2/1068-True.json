@@ -1,0 +1,17 @@
+{
+  "answer": "To solve this problem, we need to carefully track the sequence of events and how they affect the number of meatballs remaining.\n\n---\n\n### Step 1: Understand the initial order\n\n> \"Sidney ordered 3 less than ten meatball sub sandwiches.\"\n\nThis means:\n$$\n10 - 3 = 7 \\text{ meatball sub sandwiches}\n$$\n\nEach sub contains 4 meatballs, so:\n$$\n7 \\times 4 = 28 \\text{ meatballs}\n$$\n\nSo, **Sidney initially has 28 meatballs**.\n\n---\n\n### Step 2: Mark eats some sandwiches\n\n> \"Mark ate 4 of Sidney's meatball sub sandwiches.\"\n\nThis means:\n$$\n4 \\times 4 = 16 \\text{ meatballs eaten}\n$$\n\nSo, the remaining meatballs after Mark eats:\n$$\n28 - 16 = 12 \\text{ meatballs}\n$$\n\nAt this point, **Sidney has 3 sub sandwiches left** (since he originally ordered 7, and Mark ate 4).\n\n---\n\n### Step 3: Sidney orders more sandwiches\n\n> \"So Sidney ordered another three sub sandwiches.\"\n\nThis implies that **after** Mark ate 4, Sidney ordered 3 more sub sandwiches.\n\nEach of these new subs contains 4 meatballs, so:\n$$\n3 \\times 4 = 12 \\text{ meatballs}\n$$\n\nNow, **Sidney has a total of 6 sub sandwiches** (3 left from before + 3 new ones), and all of them are still in his possession (not eaten).\n\nSo, the total number of meatballs that **remained** (i.e., are still in the sub sandwiches) is:\n$$\n6 \\times 4 = 24\n$$\n\n---\n\n### Final Answer\n\n#### 24",
+  "prediction": "24",
+  "seconds": 70.81929460000538,
+  "ttft": 0.16721370000595925,
+  "visible_s": 63.3527694000004,
+  "tokens": 3925,
+  "thinking_chars": 13183,
+  "tps": 55.55453489332921,
+  "truncated": false,
+  "id": 1068,
+  "thinking": true,
+  "question": "One meatball sub sandwich contains 4 meatballs.  Sidney ordered 3 less than ten meatball sub sandwiches. Then Mark ate 4 of Sidney's meatball sub sandwiches. So Sidney ordered another three sub sandwiches.  How many meatballs were in the sub sandwiches that remained?",
+  "gold": "24",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how many boxes of graham crackers are needed, we begin by calculating the total number of smores required.\n\n---\n\n### Step 1: Calculate Total Smores Needed\n\n- **Kids**: 9 kids \u00d7 2 smores each = **18 smores**\n- **Adults**: 6 adults \u00d7 1 smore each = **6 smores**\n\n**Total smores needed** = 18 + 6 = **24 smores**\n\n---\n\n### Step 2: Determine Smores Per Box\n\n- Each **sleeve** makes the base for **8 smores**\n- Each **box** contains **3 sleeves**\n\nSo, one box makes:\n$$\n3 \\text{ sleeves} \\times 8 \\text{ smores per sleeve} = 24 \\text{ smores}\n$$\n\n---\n\n### Step 3: Calculate Number of Boxes Required\n\nSince **1 box = 24 smores**, and they need **24 smores**, the number of boxes required is:\n$$\n\\frac{24 \\text{ smores}}{24 \\text{ smores per box}} = 1 \\text{ box}\n$$\n\n---\n\n#### Final Answer\n####\n1",
+  "prediction": "1",
+  "seconds": 27.285089199998765,
+  "ttft": 0.23405259999890404,
+  "visible_s": 21.238506499999858,
+  "tokens": 1163,
+  "thinking_chars": 2905,
+  "tps": 43.003209562848895,
+  "truncated": false,
+  "id": 731,
+  "thinking": true,
+  "question": "Each sleeve of graham crackers makes the base for 8 large smores.  There are 3 sleeves in a box.  If 9 kids want 2 smores apiece and 6 adults will eat 1 smore apiece, how many boxes of graham crackers will they need?",
+  "gold": "1",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

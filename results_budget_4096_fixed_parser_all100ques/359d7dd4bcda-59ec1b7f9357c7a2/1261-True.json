@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how much Alicia spends on dry-cleaning in 5 weeks, we first calculate the weekly cost of her laundry items:\n\n- **Blouses**: 5 blouses \u00d7 $5.00 = $25.00  \n- **Pants**: 2 pairs \u00d7 $8.00 = $16.00  \n- **Skirt**: 1 skirt \u00d7 $6.00 = $6.00  \n\n**Weekly total** = $25.00 + $16.00 + $6.00 = **$47.00**\n\nFor **5 weeks**, the total cost is:  \n$47.00 \u00d7 5 = **$235.00**\n\n#### 235",
+  "prediction": "235",
+  "seconds": 10.00933630000145,
+  "ttft": 0.16155609999987064,
+  "visible_s": 7.347532800000408,
+  "tokens": 599,
+  "thinking_chars": 1156,
+  "tps": 60.82928904879849,
+  "truncated": false,
+  "id": 1261,
+  "thinking": true,
+  "question": "Alicia's clothes have to be sent to the dry cleaners weekly.  Her weekly drop-off includes 5 blouses, 2 pants and 1 skirt.  If they charge her $5.00 per blouse, $6.00 per skirt and $8.00 per pair of pants, how much does she spend on dry-cleaning in 5 weeks?",
+  "gold": "235",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

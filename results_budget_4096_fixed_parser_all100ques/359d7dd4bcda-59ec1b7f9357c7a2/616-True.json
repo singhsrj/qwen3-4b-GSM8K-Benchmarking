@@ -1,0 +1,17 @@
+{
+  "answer": "After the first week: 3 inches  \nAfter the second week (doubled): 3 \u00d7 2 = 6 inches  \nAfter the third week (grew 4 inches): 6 + 4 = 10 inches  \n\n####10",
+  "prediction": "10",
+  "seconds": 5.9774623000002975,
+  "ttft": 0.10879389999990963,
+  "visible_s": 5.036787099999856,
+  "tokens": 336,
+  "thinking_chars": 888,
+  "tps": 57.25062072622412,
+  "truncated": false,
+  "id": 616,
+  "thinking": true,
+  "question": "Jane planted a beanstalk in her backyard. After the first week, it was 3 inches tall. It doubled in height the second week. It grew another 4 inches in the third week. How tall was the beanstalk after 3 weeks?",
+  "gold": "10",
+  "correct": true,
+  "peak_gpu_mib": 4226
+}

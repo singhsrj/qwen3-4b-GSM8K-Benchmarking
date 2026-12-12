@@ -1,0 +1,17 @@
+{
+  "answer": "Pam and Fred rode the roller coaster and luge at the carnival. Each ride costs 6 tickets.\n\nFirst, calculate the total number of roller coaster rides:\n- Pam rode the roller coaster 2 times.\n- Fred rode the roller coaster 4 times.\n- Total roller coaster rides = 2 + 4 = 6.\n\nNext, calculate the total number of luge rides:\n- Each of them rode the luge 2 times.\n- Total luge rides = 2 + 2 = 4.\n\nTotal rides = 6 (roller coaster) + 4 (luge) = 10 rides.\n\nEach ride costs 6 tickets, so total tickets used = 10 * 6 = 60.\n\n#### \n60",
+  "prediction": "60",
+  "seconds": 16.785982800000056,
+  "ttft": 0.15582379999978002,
+  "visible_s": 14.143243799999254,
+  "tokens": 998,
+  "thinking_chars": 2612,
+  "tps": 60.01271572030682,
+  "truncated": false,
+  "id": 132,
+  "thinking": true,
+  "question": "Pam and Fred went to a carnival. Pam rode the roller coaster 2 times while Fred rode it 4 times. After that, each of them decided to ride the luge 2 times. If each ride cost 6 tickets, how many tickets did they use that day?",
+  "gold": "60",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

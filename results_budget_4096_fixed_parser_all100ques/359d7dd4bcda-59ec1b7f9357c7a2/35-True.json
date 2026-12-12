@@ -1,0 +1,17 @@
+{
+  "answer": "Mike plays ping pong for 40 minutes. In the first 20 minutes, he scores 4 points. In the second 20 minutes, he scores **25% more points** than he did in the first 20 minutes.\n\n---\n\n### Step-by-step Calculation:\n\n- **First 20 minutes**: 4 points\n- **Second 20 minutes**: 25% more than 4 points  \n  $$\n  25\\% \\text{ of } 4 = 0.25 \\times 4 = 1\n  $$\n  $$\n  \\text{Points in second 20 minutes} = 4 + 1 = 5\n  $$\n\n- **Total points**:\n  $$\n  4 + 5 = 9\n  $$\n\n---\n\n#### 9",
+  "prediction": "9",
+  "seconds": 16.219748499999696,
+  "ttft": 0.13656920000357786,
+  "visible_s": 13.243876900000032,
+  "tokens": 964,
+  "thinking_chars": 2388,
+  "tps": 59.9380449527876,
+  "truncated": false,
+  "id": 35,
+  "thinking": true,
+  "question": "Mike plays ping pong for 40 minutes.  In the first 20 minutes, he scores 4 points.  In the second 20 minutes, he scores 25% more points.  How many total points did he score?",
+  "gold": "9",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

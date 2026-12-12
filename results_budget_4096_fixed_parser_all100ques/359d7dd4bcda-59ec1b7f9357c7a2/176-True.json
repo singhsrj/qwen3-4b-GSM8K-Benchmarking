@@ -1,0 +1,17 @@
+{
+  "answer": "The problem states: *In a race with 240 Asians, 80 were Japanese, and the rest were Chinese. If the number of boys on the Chinese team was 60, how many girls were on the Chinese team?*\n\n---\n\n### Step 1: Clarify the Problem\n\nThis is a classic case of a translation or wording issue. The phrase **\"In a race with 240 Asians\"** is ambiguous in English, but based on context and common problem structures, it's most likely that the intended meaning is:\n\n> **\"In a race with 240 participants, 80 were Japanese, and the rest were Chinese.\"**\n\nThis interpretation aligns with standard math problems where total participants are given, and nationalities are distributed among them.\n\n---\n\n### Step 2: Calculate Total Chinese Participants\n\n- Total participants = 240  \n- Japanese participants = 80  \n- Therefore, Chinese participants = $ 240 - 80 = 160 $\n\n---\n\n### Step 3: Determine Number of Girls on the Chinese Team\n\n- Boys on the Chinese team = 60  \n- Total Chinese participants = 160  \n- So, girls on the Chinese team = $ 160 - 60 = 100 $\n\n---\n\n### Final Answer\n\n#### 100",
+  "prediction": "100",
+  "seconds": 54.69063650000044,
+  "ttft": 0.18827059999966878,
+  "visible_s": 49.44302179999977,
+  "tokens": 3109,
+  "thinking_chars": 10546,
+  "tps": 57.04195607417113,
+  "truncated": false,
+  "id": 176,
+  "thinking": true,
+  "question": "In a race with 240 Asians, 80 were Japanese, and the rest were Chinese. If the number of boys on the Chinese team was 60, how many girls were on the Chinese team?",
+  "gold": "100",
+  "correct": true,
+  "peak_gpu_mib": 4176
+}

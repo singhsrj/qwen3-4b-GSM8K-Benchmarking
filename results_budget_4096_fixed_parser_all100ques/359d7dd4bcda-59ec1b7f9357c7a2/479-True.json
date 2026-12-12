@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the total cost of Tom's anniversary getaway, we analyze the problem in two parts: **plane tickets** and **hotel costs**.\n\n---\n\n### 1. **Plane Tickets**\n\n- Each plane ticket costs **$5000**\n- There are **2 people** (Tom and his wife)\n- Total cost for plane tickets = $ 5000 \\times 2 = 10{,}000 $\n\n---\n\n### 2. **Hotel Costs**\n\n- **Normal price per day**: $1500\n- **Busy weekend price increase**: 20% more than normal\n- So, the **daily rate** becomes:  \n  $$\n  1500 \\times (1 + 0.20) = 1500 \\times 1.20 = 1800\n  $$\n- They stay for **3 days**\n- Total hotel cost = $ 1800 \\times 3 = 5400 $\n\n---\n\n### 3. **Total Trip Cost**\n\n- Plane tickets: $10{,}000\n- Hotel: $5{,}400\n- **Total cost** = $ 10{,}000 + 5{,}400 = 15{,}400 $\n\n---\n\n#### 15400",
+  "prediction": "15400",
+  "seconds": 24.28974139999991,
+  "ttft": 0.1554420000011305,
+  "visible_s": 19.252375899999606,
+  "tokens": 1434,
+  "thinking_chars": 3215,
+  "tps": 59.41901381094287,
+  "truncated": false,
+  "id": 479,
+  "thinking": true,
+  "question": "Tom decides to give his wife an anniversary getaway.  The plane tickets cost $5000 each.  The hotel is 20% more expensive than normal because it is a busy weekend.  The normal price is $1500 per day.  If they are there for 3 days how much did the trip cost?",
+  "gold": "15400",
+  "correct": true,
+  "peak_gpu_mib": 4179
+}

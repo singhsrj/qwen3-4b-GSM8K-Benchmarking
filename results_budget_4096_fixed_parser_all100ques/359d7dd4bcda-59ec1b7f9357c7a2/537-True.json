@@ -1,0 +1,17 @@
+{
+  "answer": "#### 188",
+  "prediction": "188",
+  "seconds": 11.222598899999866,
+  "ttft": 0.21583629999986442,
+  "visible_s": 11.137360299999273,
+  "tokens": 667,
+  "thinking_chars": 1752,
+  "tps": 60.59896305816347,
+  "truncated": false,
+  "id": 537,
+  "thinking": true,
+  "question": "Four books are arranged on a shelf. The first book is 31 mm thick while the second book is 50 mm thick. The third book is 5 mm less thick than the second book, and the fourth book is twice as thick as the first book. What is the total thickness of the four books?",
+  "gold": "188",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. Ted the T-Rex needs to figure out how much potato salad to bring for the picnic. There are adults and children. First, let me break down the problem.\n\nSo, an adult dinosaur eats 10 lbs of potato salad. A child eats half as much as an adult. So, half of 1. Let me calculate that first. Half of 10 lbs is 5 lbs. So each child eats 5 lbs.\n\nThen, there are 20 adults and 5 children. So I need to find the total for adults and the total for children, then add them together.\n\nLet's start with the adults. 20 adults, each eating 10 lbs. So 20 times 10. Let me compute that. 20 * 10 = 200 lbs. So adults eat 200 lbs total.\n\nNow the children. There are 5 children, each eating 5 lbs. So 5 * 5. That's 25 lbs. So children eat 25 lbs total.\n\nThen, total potato salad needed is adults + children. So 200 + 25 = 225 lbs.\n\nWait, let me check again. Maybe I made a mistake. Let's verify.\n\nAdults: 20 adults * 10 lbs = 200 lbs. Correct.\n\nChildren: each child eats half of an adult's amount. Adult is 10, so child is 5. 5 children * 5 lbs = 25 lbs. Correct.\n\nTotal: 200 + 25 = 225. That seems right.\n\nI think that's it. So Ted needs to bring 225 pounds.\n</think>\n\n#### 225",
+  "prediction": "225",
+  "seconds": 6.193614900001194,
+  "ttft": 0.06929479999962496,
+  "visible_s": 0.06929479999962496,
+  "tokens": 374,
+  "thinking_chars": 0,
+  "tps": 61.06935045234591,
+  "truncated": false,
+  "id": 90,
+  "thinking": false,
+  "question": "Ted the T-Rex was planning to bring potato salad to the dinosaur picnic.  He knows that an adult dinosaur will eat 10 lbs of potato salad, and a child will eat half as much as an adult.  If there will be 20 adults and 5 children at the picnic, how many pounds of potato salad does Ted need to bring to the picnic if he hopes to have enough to feed everyone?",
+  "gold": "225",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "John buys milk ($2) and eggs ($3) as food items, which are tax-free. The nonfood items are light bulbs ($3), cups ($3), and roach traps ($4), totaling $10 before tax. A 10% tax on nonfood items adds $1 to this amount. Thus, the total cost is $5 (food) + $11 (nonfood with tax) = $16.\n\n####16",
+  "prediction": "16",
+  "seconds": 10.860777400001098,
+  "ttft": 0.10159100000055332,
+  "visible_s": 9.27856310000061,
+  "tokens": 650,
+  "thinking_chars": 1744,
+  "tps": 60.41619321284485,
+  "truncated": false,
+  "id": 143,
+  "thinking": true,
+  "question": "John buys milk for 2 dollars, eggs for 3 dollars, light bulbs for 3 dollars, cups for 3 dollars, and roach traps for 4 dollars.  If there is a 10% tax on all nonfood items how much did everything cost.",
+  "gold": "16",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

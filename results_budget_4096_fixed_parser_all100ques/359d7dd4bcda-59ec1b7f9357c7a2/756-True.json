@@ -1,0 +1,17 @@
+{
+  "answer": "To solve the problem, we begin by understanding the voting structure. The council has a total of **33 people**, and the regulation passed with **twice as many votes in favor as against** it.\n\n---\n\n### Step 1: Define Variables\n\nLet:\n- $ x $ = number of votes **against** the regulation\n- Then, $ 2x $ = number of votes **in favor**\n\nThis is based on the statement that \"the vote passed with twice as many votes in favor as there were against it.\"\n\n---\n\n### Step 2: Set Up the Equation\n\nSince the total number of people on the council is 33, and all of them voted (as implied by the context), we have:\n\n$$\nx + 2x = 33\n$$\n\n$$\n3x = 33\n$$\n\n$$\nx = 11\n$$\n\nSo, there were **11 votes against** the regulation.\n\nTherefore, the number of votes **in favor** is:\n\n$$\n2x = 2 \\times 11 = 22\n$$\n\n---\n\n### Step 3: Verify the Result\n\n- Votes in favor: 22\n- Votes against: 11\n- Total: $ 22 + 11 = 33 $ \u2705\n- Ratio: $ \\frac{22}{11} = 2 $ \u2705\n\nAll conditions are satisfied.\n\n---\n\n### Final Answer\n\n#### 22",
+  "prediction": "22",
+  "seconds": 16.622766299999057,
+  "ttft": 0.10987039999963599,
+  "visible_s": 11.43655629999921,
+  "tokens": 986,
+  "thinking_chars": 2409,
+  "tps": 59.71345656428716,
+  "truncated": false,
+  "id": 756,
+  "thinking": true,
+  "question": "A council met to vote on a new regulation. The vote passed with twice as many votes in favor of the new regulation as there were against it. If there are 33 people on the council, what was the number of votes in favor of the new regulation?",
+  "gold": "22",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

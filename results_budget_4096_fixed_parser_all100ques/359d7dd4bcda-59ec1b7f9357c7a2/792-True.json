@@ -1,0 +1,17 @@
+{
+  "answer": "Damien finds 10 bottle caps per day, each worth $0.25. Over a 30-day month, he collects $10 \\times 0.25 = 2.50$ per day. Multiplying by 30 days gives $2.50 \\times 30 = 75$. \n\n####75",
+  "prediction": "75",
+  "seconds": 9.124349700003222,
+  "ttft": 0.09928720000607427,
+  "visible_s": 7.847535700006119,
+  "tokens": 548,
+  "thinking_chars": 1397,
+  "tps": 60.721991122843804,
+  "truncated": false,
+  "id": 792,
+  "thinking": true,
+  "question": "Damien created a currency based on bottle caps and got his friends to take part.  He finds 10 bottle caps a day on his way home and each bottle cap is worth $.25.  How much money does he make in a 30 day month?",
+  "gold": "75",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

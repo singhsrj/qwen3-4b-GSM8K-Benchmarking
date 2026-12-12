@@ -1,0 +1,17 @@
+{
+  "answer": "",
+  "prediction": null,
+  "seconds": 75.59300579999945,
+  "ttft": 0.3567814999996699,
+  "visible_s": null,
+  "tokens": 4096,
+  "thinking_chars": 13552,
+  "tps": 54.44232201501029,
+  "truncated": true,
+  "id": 672,
+  "thinking": true,
+  "question": "Christina records her mood every day on a calendar. Over the past thirty days of moods, she had twelve good days and eight bad days and the rest were neutral. Her first eight days were good, her second eight days were bad, and her third eight days were neutral. If the next three days were good, neutral, and good, how many good days were left in the month?",
+  "gold": "2",
+  "correct": false,
+  "peak_gpu_mib": 4318
+}

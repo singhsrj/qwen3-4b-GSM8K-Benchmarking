@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is that Jeff and Brad are dividing 100 dollars, and Jeff gets 4 times as much as Brad. We need to find out how much Jeff gets. Hmm, let's break this down.\n\nFirst, let's define variables. Let's say Brad gets B dollars. Then Jeff gets 4 times as much as Brad, so Jeff gets 4B dollars. Together, they have 100 dollars. So the total amount they have is Jeff's amount plus Brad's amount equals 100. That is, 4B + B = 100. Let me check that. If Brad has B, Jeff has 4B, so total is 5B. Yeah, 5B = 100. Then B = 1. Wait, no, 100 divided by 5 is 20. So Brad gets 20, Jeff gets 4 times that, which is 80. Let me make sure.\n\nLet's write the equation: Let Brad's amount be B. Then Jeff's amount is 4B. Total is B + 4B = 5B = 100. So B = 100 / 5 = 20. Therefore, Jeff gets 4 * 20 = 80. That seems right. Let's check: 80 + 20 = 100, which is the total. And Jeff has 4 times Brad's amount (80 is 4*20). Yep, that works. So the answer should be 80.\n</think>\n\nTo solve the problem, we define:\n\n- Let $ B $ be the amount Brad gets.\n- Then Jeff gets $ 4B $ (since Jeff gets 4 times as much as Brad).\n\nThe total amount they divide is $ 100, so:\n\n$$\nB + 4B = 100\n$$\n\n$$\n5B = 100\n$$\n\n$$\nB = \\frac{100}{5} = 20\n$$\n\nTherefore, Jeff gets:\n\n$$\n4B = 4 \\times 20 = 80\n$$\n\n#### 80",
+  "prediction": "80",
+  "seconds": 7.89926910000213,
+  "ttft": 0.14938170000095852,
+  "visible_s": 0.14938170000095852,
+  "tokens": 470,
+  "thinking_chars": 0,
+  "tps": 60.646405519803565,
+  "truncated": false,
+  "id": 544,
+  "thinking": false,
+  "question": "Jeff and Brad are trying to divide 100 dollars between them. Jeff gets 4 times as much as Brad. How much does Jeff get in dollars?",
+  "gold": "80",
+  "correct": true,
+  "peak_gpu_mib": 4060
+}

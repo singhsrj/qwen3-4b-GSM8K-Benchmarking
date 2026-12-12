@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is about Lloyd earning money from Math tutoring. He earns $10 an hour. First week he tutored 5 hours, second week 8 hours. We need to find out how much he earned for the first two weeks.\n\nHmm, so first, I need to calculate how many hours he tutored in total over the two weeks. Then multiply that by the hourly rate to get the total earnings.\n\nFirst week: 5 hours. Second week: 8 hours. So total hours = 5 + 8 = 13 hours.\n\nThen, since he earns $10 per hour, total earnings would be 13 hours * $10/hour. Let me check that.\n\nWait, 5 hours first week: 5 * 10 = $50. Second week: 8 * 10 = $80. Then total is 50 + 80 = $130. Oh, that's another way to do it. So either way, total hours 13, 13*10=130.\n\nYes, that makes sense. So the answer should be 130.\n\nLet me verify again. First week 5 hours at $10: 5*10=50. Second week 8 hours: 8*10=80. 50+80=130. Yep, that's right. So total earnings for two weeks is $130.\n</think>\n\nLloyd earned $10 per hour. For the first week, he tutored 5 hours: $5 \\times 10 = 50$. For the second week, he tutored 8 hours: $8 \\times 10 = 80$. Adding both weeks: $50 + 80 = 130$.\n\n#### 130",
+  "prediction": "130",
+  "seconds": 6.575089299998581,
+  "ttft": 0.08114930000010645,
+  "visible_s": 0.08114930000010645,
+  "tokens": 397,
+  "thinking_chars": 0,
+  "tps": 61.134869527870954,
+  "truncated": false,
+  "id": 179,
+  "thinking": false,
+  "question": "Lloyd earns $10 an hour on Math tutoring.  He tutored 5 hours for the first week and 8 hours for the second week. How much did he earn for the first two weeks?",
+  "gold": "130",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

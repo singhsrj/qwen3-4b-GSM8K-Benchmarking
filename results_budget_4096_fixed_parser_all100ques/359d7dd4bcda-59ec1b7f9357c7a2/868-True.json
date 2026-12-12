@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how much Greg will spend on jello, we begin by calculating the total number of jello cups needed. With 30 kids and each child receiving 4 cups:\n\n$$\n30 \\times 4 = 120 \\text{ cups}\n$$\n\nNext, we find out how many boxes of jello are required. Since one box makes 10 cups:\n\n$$\n\\frac{120}{10} = 12 \\text{ boxes}\n$$\n\nEach box costs $1.25, so the total cost is:\n\n$$\n12 \\times 1.25 = 15\n$$\n\n#### 15",
+  "prediction": "15",
+  "seconds": 9.159950299999764,
+  "ttft": 0.32976269999926444,
+  "visible_s": 6.810969000000114,
+  "tokens": 536,
+  "thinking_chars": 1030,
+  "tps": 60.71228651306005,
+  "truncated": false,
+  "id": 868,
+  "thinking": true,
+  "question": "A three-ounce box of flavored jello makes 10 small jello cups.  Greg wants to make small jello cups for his son's outdoor birthday party.  There will be 30 kids and he wants to have enough so that each kid can have 4 jello cups.  Jello is currently on sale for $1.25.  How much will he spend on jello?",
+  "gold": "15",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

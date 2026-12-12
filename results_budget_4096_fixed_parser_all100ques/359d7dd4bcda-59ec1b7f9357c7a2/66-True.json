@@ -1,0 +1,17 @@
+{
+  "answer": "To determine the total number of people all four schools have sent to the basketball tournament, we begin by analyzing the composition of each school's participation.\n\n---\n\n### Step 1: Break Down Per School\n\nEach school sends:\n\n- **Girls\u2019 basketball team**: 5 players  \n- **Boys\u2019 basketball team**: 5 players  \n- **Coach for girls\u2019 team**: 1 coach  \n- **Coach for boys\u2019 team**: 1 coach  \n\nSo, per school:\n$$\n5 \\text{ (girls)} + 5 \\text{ (boys)} + 1 \\text{ (girls coach)} + 1 \\text{ (boys coach)} = 12 \\text{ people}\n$$\n\n---\n\n### Step 2: Multiply by Number of Schools\n\nThere are **4 schools**, so the total number of people is:\n$$\n4 \\times 12 = 48\n$$\n\n---\n\n### Final Answer\n\n#### 48",
+  "prediction": "48",
+  "seconds": 43.13581880000129,
+  "ttft": 0.23313240000061342,
+  "visible_s": 39.832177400001456,
+  "tokens": 906,
+  "thinking_chars": 2641,
+  "tps": 21.11780603057411,
+  "truncated": false,
+  "id": 66,
+  "thinking": true,
+  "question": "There are four schools competing at a basketball tournament. Each school has sent a girls\u2019 basketball team and a boys\u2019 basketball team and each team has 5 players each. Each school has also sent a coach for each team. In total, how many people have all of the schools sent?",
+  "gold": "48",
+  "correct": true,
+  "peak_gpu_mib": 4179
+}

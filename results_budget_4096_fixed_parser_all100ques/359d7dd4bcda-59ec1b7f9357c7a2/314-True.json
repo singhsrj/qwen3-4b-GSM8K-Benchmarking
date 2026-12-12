@@ -1,0 +1,17 @@
+{
+  "answer": "To solve the problem, we define variables based on the given relationships:\n\n- Let $ D $ represent the number of players on **defense**.\n- Then, the number of players on **offense** is $ 2D $ (since there are twice as many players on offense as on defense).\n- The number of players on **special teams** is $ \\frac{D}{2} $ (since there are half as many players on special teams as on defense).\n\nThe total number of team members is given as 105. Therefore, we can write the equation:\n\n$$\n\\text{Offense} + \\text{Defense} + \\text{Special Teams} = 105\n$$\n\nSubstituting the expressions:\n\n$$\n2D + D + \\frac{D}{2} = 105\n$$\n\nSimplify the left-hand side:\n\n$$\n3D + \\frac{D}{2} = 105\n$$\n\nTo eliminate the fraction, multiply the entire equation by 2:\n\n$$\n6D + D = 210\n$$\n\n$$\n7D = 210\n$$\n\n$$\nD = \\frac{210}{7} = 30\n$$\n\n---\n\n#### 30",
+  "prediction": "30",
+  "seconds": 14.367264499996963,
+  "ttft": 0.11521229999925708,
+  "visible_s": 9.871587799992994,
+  "tokens": 854,
+  "thinking_chars": 1909,
+  "tps": 59.92384479247053,
+  "truncated": false,
+  "id": 314,
+  "thinking": true,
+  "question": "A football team has 105 members.  There are twice as many players on the offense as there is on the defense. There is half the number of players on the special teams as there is on the defense.  How many players are on the defense?",
+  "gold": "30",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

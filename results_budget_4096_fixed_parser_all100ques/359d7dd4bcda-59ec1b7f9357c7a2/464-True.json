@@ -1,0 +1,17 @@
+{
+  "answer": "Finley started the race in **1st place**. Let's analyze her position step by step:\n\n1. **Started in 1st place**.\n2. **Fell back 5 spots**: This means she moved down 5 positions in the race.  \n   \u2192 New position: $1 + 5 = 6$ (6th place).\n3. **Moved ahead 2 spots**: She moved up 2 positions.  \n   \u2192 New position: $6 - 2 = 4$ (4th place).\n4. **Fell behind 3 spots**: She moved down 3 positions.  \n   \u2192 New position: $4 + 3 = 7$ (7th place).\n5. **Jumped ahead 1 spot to finish the race**: She moved up 1 position.  \n   \u2192 Final position: $7 - 1 = 6$ (6th place).\n\nEach step follows the logic of moving \"ahead\" (lower number) or \"behind\" (higher number) in the race standings. The final position after all movements is **6th place**.\n\n#### 6",
+  "prediction": "6",
+  "seconds": 63.29921839999952,
+  "ttft": 0.24961629999961588,
+  "visible_s": 58.86925709999923,
+  "tokens": 3555,
+  "thinking_chars": 11645,
+  "tps": 56.38463616207625,
+  "truncated": false,
+  "id": 464,
+  "thinking": true,
+  "question": "Finley took part in a 100-meter race.  She started off in first, but then fell back 5 spots.  She then moved ahead 2 spots, before falling behind 3.  Lastly, she jumped ahead 1 spot to finish the race.  What place did she finish in?",
+  "gold": "6",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

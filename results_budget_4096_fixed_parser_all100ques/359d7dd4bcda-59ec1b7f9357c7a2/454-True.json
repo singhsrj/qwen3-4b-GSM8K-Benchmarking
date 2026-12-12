@@ -1,0 +1,17 @@
+{
+  "answer": "Marin and Nancy each eat 4 apples per day, so together they eat $4 + 4 = 8$ apples per day. Over 30 days, they eat $8 \\times 30 = 240$ apples.\n\n#### 240",
+  "prediction": "240",
+  "seconds": 4.866967100000693,
+  "ttft": 0.0544886999996379,
+  "visible_s": 3.916326200000185,
+  "tokens": 293,
+  "thinking_chars": 757,
+  "tps": 60.88619124040965,
+  "truncated": false,
+  "id": 454,
+  "thinking": true,
+  "question": "Marin and his neighbor Nancy each eat 4 apples a day. How many apples do they eat in 30 days?",
+  "gold": "150",
+  "correct": false,
+  "peak_gpu_mib": 4180
+}

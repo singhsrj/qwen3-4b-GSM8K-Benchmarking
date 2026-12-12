@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how many fourth-grade boys were at Small Tree School on Friday, we begin by analyzing the total number of students and the absences.\n\n---\n\n### Step 1: Total Number of Students\n\nWe are told that there are **96 fourth-graders** in total.\n\n---\n\n### Step 2: Number of Girls and Boys\n\nOut of these 96 students, **43 are girls**. Therefore, the number of boys is:\n\n$$\n\\text{Boys} = 96 - 43 = 53\n$$\n\nSo, there are **53 boys** in total.\n\n---\n\n### Step 3: Absences on Friday\n\nOn Friday:\n- **5 girls** were absent\n- **4 boys** were absent\n\nThis means the number of boys who were **present** on Friday is:\n\n$$\n\\text{Boys Present} = 53 - 4 = 49\n$$\n\n---\n\n### Final Verification (Optional but Helpful)\n\nWe can also verify this using total attendance:\n- Total students absent = $5 + 4 = 9$\n- Total students present = $96 - 9 = 87$\n- Girls present = $43 - 5 = 38$\n- Boys present = $87 - 38 = 49$\n\nThis confirms our calculation.\n\n---\n\n#### 49",
+  "prediction": "49",
+  "seconds": 12.500841099999889,
+  "ttft": 0.14176039999983914,
+  "visible_s": 7.7591341999996075,
+  "tokens": 747,
+  "thinking_chars": 1517,
+  "tps": 60.44093726983189,
+  "truncated": false,
+  "id": 364,
+  "thinking": true,
+  "question": "There are 96 fourth-graders at Small Tree  School. 43 of them are girls. On Friday, 5 fourth-grade girls and 4 fourth-grade boys were absent. How many fourth grade boys were at Small Tree  School on Friday?",
+  "gold": "49",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "Each person consumes 0.2 kg of rice per meal. With 2 meals (lunch and dinner) per day, each person eats $0.2 \\times 2 = 0.4$ kg of rice daily. For 5 members, the total daily consumption is $5 \\times 0.4 = 2$ kg. \n\nA 42 kg bag of rice will last $\\frac{42}{2} = 21$ days. Converting days to weeks: $\\frac{21}{7} = 3$.\n\n#### 3",
+  "prediction": "3",
+  "seconds": 16.661094400000366,
+  "ttft": 0.14599380000072415,
+  "visible_s": 14.6215787000001,
+  "tokens": 997,
+  "thinking_chars": 2785,
+  "tps": 60.37550292733381,
+  "truncated": false,
+  "id": 296,
+  "thinking": true,
+  "question": "Each person in a certain household consumes 0.2 kg of rice every meal. Supposing 5 members of the household eat rice every lunch and dinner, how many weeks will a 42 kg bag of rice last?",
+  "gold": "3",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

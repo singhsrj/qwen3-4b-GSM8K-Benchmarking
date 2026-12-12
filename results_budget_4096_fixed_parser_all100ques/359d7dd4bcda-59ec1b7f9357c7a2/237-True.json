@@ -1,0 +1,17 @@
+{
+  "answer": "Johnny started with an allowance of $20 and added an extra $10, resulting in a total investment of $30. This amount tripled over the course of a year. \n\n$$\n30 \\times 3 = 90\n$$\n\n#### 90",
+  "prediction": "90",
+  "seconds": 8.823187599999983,
+  "ttft": 0.11002740000003541,
+  "visible_s": 7.765884000000369,
+  "tokens": 500,
+  "thinking_chars": 1433,
+  "tps": 57.38893433454833,
+  "truncated": false,
+  "id": 237,
+  "thinking": true,
+  "question": "Johnny took his allowance of $20 and added an extra $10 to it.  He then invested this sum of money, which tripled in a year.  How much money did he have after a year?",
+  "gold": "90",
+  "correct": true,
+  "peak_gpu_mib": 4323
+}

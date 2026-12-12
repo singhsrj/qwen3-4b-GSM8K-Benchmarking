@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how much Ellen pays for one carrot every day, we start by analyzing the costs of each item:\n\n- **Salad**: $6  \n- **Yogurt**: Half the price of the salad \u2192 $6 \u00f7 2 = $3  \n- **Carrots**: She eats **two** carrots per day. Let the cost of **one carrot** be $ x $. Then the total cost for two carrots is $ 2x $.\n\nThe total daily cost for all items is given as $11. So we can write the equation:\n\n$$\n\\text{Salad} + \\text{Yogurt} + \\text{Two Carrots} = 11\n$$\n$$\n6 + 3 + 2x = 11\n$$\n\nSimplify:\n$$\n9 + 2x = 11\n$$\n\nSubtract 9 from both sides:\n$$\n2x = 2\n$$\n\nDivide by 2:\n$$\nx = 1\n$$\n\nThus, Ellen pays **$1** for one carrot every day.\n\n#### 1",
+  "prediction": "1",
+  "seconds": 10.269725500002096,
+  "ttft": 0.09626250000292202,
+  "visible_s": 6.4354394000038155,
+  "tokens": 615,
+  "thinking_chars": 1138,
+  "tps": 60.454868327330765,
+  "truncated": false,
+  "id": 892,
+  "thinking": true,
+  "question": "Ellen is on a diet. She eats two carrots, a salad, and a yogurt every day. The salad costs her $6, while the yogurt is half the price. How much does Ellen pay for one carrot every day when in total she pays $11 for her goods?",
+  "gold": "1",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

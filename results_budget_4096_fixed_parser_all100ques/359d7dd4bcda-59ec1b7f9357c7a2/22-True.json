@@ -1,0 +1,17 @@
+{
+  "answer": "Billy sold 7 DVDs on Tuesday.\n\n####7",
+  "prediction": "7",
+  "seconds": 6.080718600000182,
+  "ttft": 0.10198429999945802,
+  "visible_s": 5.915903200000685,
+  "tokens": 365,
+  "thinking_chars": 1103,
+  "tps": 61.05142938958941,
+  "truncated": false,
+  "id": 22,
+  "thinking": true,
+  "question": "Billy sells DVDs. He has 8 customers on Tuesday. His first 3 customers buy one DVD each.  His next 2 customers buy 2 DVDs each.  His last 3 customers don't buy any DVDs. How many DVDs did Billy sell on Tuesday?",
+  "gold": "7",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

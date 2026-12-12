@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem is about Parker chewing gum. He chews 4 pieces a day, and each pack has 15 pieces. We need to find out how many packs he needs to last 30 days. \n\nFirst, I should figure out how many pieces he uses in total over 30 days. Since he uses 4 pieces each day, for 30 days that's 4 times 30. Let me calculate that: 4 * 30 = 120. So he needs 120 pieces of gum for 30 days.\n\nNow, each pack has 15 pieces. So we need to find out how many packs of 15 pieces make up 120 pieces. That's like dividing the total pieces by the number of pieces per pack. So 120 divided by 15. Let me do that division: 120 / 15 = 8. \n\nWait, is that right? Let me check. If each pack is 15 pieces, then 8 packs would be 8 * 15 = 120 pieces. And he needs 120 pieces for 30 days (since 4 per day * 30 days = 120). So 8 packs should be enough. \n\nBut wait, do we have to consider if there's a remainder? Like, if it wasn't a whole number, we'd have to round up. But here, 120 divided by 15 is exactly 8, so no remainder. So he needs 8 packs. \n\nLet me just make sure I didn't make a mistake. Let's think again. Days: 30. Pieces per day: 4. Total pieces: 30 * 4 = 120. Pieces per pack: 15. Packs needed: 120 / 15 = 8. Yep, that seems right. So the answer is 8.\n</think>\n\nParker uses 4 pieces of gum per day for 30 days, so he needs $4 \\times 30 = 120$ pieces total. Each pack contains 15 pieces, so the number of packs required is $120 \\div 15 = 8$. \n\n#### 8",
+  "prediction": "8",
+  "seconds": 8.246893599999567,
+  "ttft": 0.19924509999964357,
+  "visible_s": 0.19924509999964357,
+  "tokens": 490,
+  "thinking_chars": 0,
+  "tps": 60.88535002801348,
+  "truncated": false,
+  "id": 730,
+  "thinking": false,
+  "question": "Parker chews 4 pieces of gum a day.  A pack of gum has 15 pieces of chewing gum per pack.  How many packs of gum will he need to last him 30 days?",
+  "gold": "8",
+  "correct": true,
+  "peak_gpu_mib": 4177
+}

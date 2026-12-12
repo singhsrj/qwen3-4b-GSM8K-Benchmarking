@@ -1,0 +1,17 @@
+{
+  "answer": "John buys phones for himself, his 2 kids, and his wife, totaling 4 phones. The first 2 phones are at full price ($600 each), and the remaining 2 phones are half price ($300 each). \n\nTotal cost = (2 \u00d7 $600) + (2 \u00d7 $300) = $1200 + $600 = $1800.\n\n####1800",
+  "prediction": "1800",
+  "seconds": 15.266336199998477,
+  "ttft": 0.08768139999847335,
+  "visible_s": 13.674867799998538,
+  "tokens": 915,
+  "thinking_chars": 2546,
+  "tps": 60.282815345830656,
+  "truncated": false,
+  "id": 969,
+  "thinking": true,
+  "question": "John decides to buy new phones for him, his 2 kids, and his wife.  Each phone after the first 2 is half price.  If the phone price is $600 how much did he pay for them all?",
+  "gold": "1800",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

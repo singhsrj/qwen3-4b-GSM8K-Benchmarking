@@ -1,0 +1,17 @@
+{
+  "answer": "Hannah burns 2 hours of aerobics (500 cal/hr) \u2192 2 \u00d7 500 = 1000 calories.  \nShe runs 1 hour (600 cal/hr) \u2192 1 \u00d7 600 = 600 calories.  \nTotal calories burned = 1000 + 600 = 1600 calories.  \n\nShe needs 100 ml per 200 calories.  \nNumber of 200-calorie units in 1600 calories = 1600 \u00f7 200 = 8.  \nTotal water needed = 8 \u00d7 100 = 800 ml.  \n\n####800",
+  "prediction": "800",
+  "seconds": 9.50889190000089,
+  "ttft": 0.09640110000145796,
+  "visible_s": 6.900233800000933,
+  "tokens": 571,
+  "thinking_chars": 1097,
+  "tps": 60.66579595489823,
+  "truncated": false,
+  "id": 586,
+  "thinking": true,
+  "question": "Hannah needs to drink 100 ml of water for every 200 calories she burns. She spends 2 hours doing aerobics, which burns 500 calories/hour, and 1 hour running, which burns 600 calories/hour. How many ml of water does she need to drink?",
+  "gold": "800",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

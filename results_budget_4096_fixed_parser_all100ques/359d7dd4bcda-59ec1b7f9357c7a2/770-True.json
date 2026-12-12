@@ -1,0 +1,17 @@
+{
+  "answer": "The perfume company has 4 vanilla scents and 8 fruity scents available. They sold 5 units of each vanilla scent and 2 units of each fruity scent. \n\nTotal vanilla sales = 4 scents \u00d7 5 units = 20  \nTotal fruity sales = 8 scents \u00d7 2 units = 16  \n\nDifference = 20 - 16 = 4  \n\n####4",
+  "prediction": "4",
+  "seconds": 23.719845300000088,
+  "ttft": 0.12593360000028042,
+  "visible_s": 22.245052000000214,
+  "tokens": 1400,
+  "thinking_chars": 4797,
+  "tps": 59.33865375005457,
+  "truncated": false,
+  "id": 770,
+  "thinking": true,
+  "question": "A perfume company is trying to create new scents. They already have 4 vanilla scents and 8 fruity scents available and they need to decide which kind of scent to focus on. They decide to focus on whichever scent sells the most and monitor their number of sales as part of their research. By the end of the day, they sell 5 of each of the vanilla scents and 2 of each of the fruity scents available. How many more vanilla scents sold compared with the fruity scents?",
+  "gold": "4",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

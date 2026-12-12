@@ -92,7 +92,7 @@ def main():
     ids=list(range(len(ds)))
     random.Random(42).shuffle(ids)
     config=dict(model=model,options=dict(num_ctx=8192,num_predict=2048,temperature=0,seed=42))
-    out=Path('results_budget_4096_fixed_parser')/(tag['digest'][:12]+'-'+ds._fingerprint)
+    out=Path('results_budget_4096_fixed_parser_all100ques')/(tag['digest'][:12]+'-'+ds._fingerprint)
     out.mkdir(parents=True,exist_ok=True)
     (out/'config.json').write_text(json.dumps(dict(config,tag=tag,sample_seed=42),indent=2))
     rows=[]

@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. The problem says Andy plants 90 geraniums and 40 fewer petunias than geraniums. We need to find the total number of flowers he plants.\n\nFirst, let's break down the information. Geraniums are 90. Then petunias are 40 fewer than geraniums. So, petunias = geraniums - 40. That makes sense. So if geraniums are 90, then petunas would be 90 minus 40. Let me calculate that. 90 minus 40 is 50. So petunias are 50.\n\nThen total flowers would be geraniums plus petunias. So 90 plus 50. Let's add those. 90 + 50 is 140. So the total number of flowers is 140.\n\nWait, let me double-check. The problem says \"40 fewer petunias that geraniums\". So petunias are 40 less than geraniums. So yes, 90 - 40 = 50 petunias. Then total is 90 + 50 = 140. That seems right. I think that's correct.\n</think>\n\nAndy plants 90 geraniums. Since he plants 40 fewer petunias than geraniums, the number of petunias is $90 - 40 = 50$. The total number of flowers is $90 + 50 = 140$.\n\n#### 140",
+  "prediction": "140",
+  "seconds": 6.177189500000168,
+  "ttft": 0.09498299999995652,
+  "visible_s": 0.09498299999995652,
+  "tokens": 344,
+  "thinking_chars": 0,
+  "tps": 56.557375566786284,
+  "truncated": false,
+  "id": 222,
+  "thinking": false,
+  "question": "Andy plants 90 geraniums and 40 fewer petunias that geraniums. How many flowers does he plant total?",
+  "gold": "140",
+  "correct": true,
+  "peak_gpu_mib": 4206
+}

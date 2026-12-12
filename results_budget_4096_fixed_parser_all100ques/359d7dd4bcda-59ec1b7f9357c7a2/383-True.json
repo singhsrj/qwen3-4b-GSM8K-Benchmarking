@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how much profit Millie makes per hour that she spends running the lemonade stand, we follow these steps:\n\n---\n\n### **Step 1: Calculate Total Cups of Lemonade**\nMillie buys enough supplies for **3 pitchers**, and each pitcher holds **12 cups**.\n\n$$\n\\text{Total cups} = 3 \\times 12 = 36 \\text{ cups}\n$$\n\n---\n\n### **Step 2: Determine Time to Sell All Lemonade**\nShe sells an average of **4 cups per hour**. To find out how long it takes to sell all 36 cups:\n\n$$\n\\text{Time (hours)} = \\frac{36 \\text{ cups}}{4 \\text{ cups/hour}} = 9 \\text{ hours}\n$$\n\nSo, Millie runs the stand for **9 hours** to sell all the lemonade.\n\n---\n\n### **Step 3: Calculate Total Revenue**\nEach cup is sold for **$1**, so:\n\n$$\n\\text{Total revenue} = 36 \\text{ cups} \\times \\$1/\\text{cup} = \\$36\n$$\n\n---\n\n### **Step 4: Calculate Total Cost**\nThe problem states that Millie spends **$18** on supplies.\n\n$$\n\\text{Total cost} = \\$18\n$$\n\n---\n\n### **Step 5: Compute Total Profit**\n$$\n\\text{Total profit} = \\text{Revenue} - \\text{Cost} = \\$36 - \\$18 = \\$18\n$$\n\n---\n\n### **Step 6: Find Profit Per Hour**\nNow, divide the total profit by the number of hours she runs the stand:\n\n$$\n\\text{Profit per hour} = \\frac{\\$18}{9 \\text{ hours}} = \\$2 \\text{ per hour}\n$$\n\n---\n\n#### 2",
+  "prediction": "2",
+  "seconds": 18.029163000001063,
+  "ttft": 0.1565719000009267,
+  "visible_s": 11.336797500000102,
+  "tokens": 1069,
+  "thinking_chars": 2375,
+  "tps": 59.813421292447735,
+  "truncated": false,
+  "id": 383,
+  "thinking": true,
+  "question": "Millie decides to open a lemonade stand. She spends $18 to buy enough supplies to make 3 pitchers of lemonade. Each pitcher holds 12 cups of lemonade. She sells each cup of lemonade for $1. She sells an average of 4 cups per hour that her lemonade stand is open. If Millie sells all of the lemonade, how much profit will she make per hour that she spends running the lemonade stand?",
+  "gold": "2",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

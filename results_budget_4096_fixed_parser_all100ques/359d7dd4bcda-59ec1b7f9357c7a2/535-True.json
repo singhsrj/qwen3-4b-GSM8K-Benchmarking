@@ -1,0 +1,17 @@
+{
+  "answer": "Nick had twice as many candies as George initially. George ate 5 candies and now has 3 left. To find George's initial count:  \n$$\nG - 5 = 3 \\implies G = 8\n$$  \nNick had $2 \\times G = 2 \\times 8 = 16$ candies. Since Nick didn't eat any candies, he still has 16.\n\n#### 16",
+  "prediction": "16",
+  "seconds": 19.043631300002744,
+  "ttft": 0.45693410000239965,
+  "visible_s": 17.491370800002187,
+  "tokens": 1100,
+  "thinking_chars": 3717,
+  "tps": 59.18285479153001,
+  "truncated": false,
+  "id": 535,
+  "thinking": true,
+  "question": "Nick had twice as many candies as George. Then George ate 5 candies. Now George has 3 candies left. How many candies does Nick have?",
+  "gold": "16",
+  "correct": true,
+  "peak_gpu_mib": 4063
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "James swims 60% of a 20-mile lake, which is $ 0.6 \\times 20 = 12 $ miles. At a speed of 2 mph, this takes $ \\frac{12}{2} = 6 $ hours.  \n\nHe rests for half the time of the swimming segment, so $ \\frac{6}{2} = 3 $ hours.  \n\nThe remaining distance is $ 20 - 12 = 8 $ miles. Swimming at half his original speed (1 mph), this takes $ \\frac{8}{1} = 8 $ hours.  \n\nTotal time: $ 6 + 3 + 8 = 17 $.  \n\n#### 17",
+  "prediction": "17",
+  "seconds": 24.570495499999197,
+  "ttft": 0.11472599999979138,
+  "visible_s": 21.902925800000048,
+  "tokens": 1436,
+  "thinking_chars": 4663,
+  "tps": 58.71980760185158,
+  "truncated": false,
+  "id": 945,
+  "thinking": true,
+  "question": "James loves to go swimming and has to swim across a 20-mile lake.  He can swim at a pace of 2 miles per hour.  He swims 60% of the distance.  After that, he stops on an island and rests for half as long as the swimming time.  He then finishes the remaining distance while going half the speed.  How long did it take him to get across the lake?",
+  "gold": "17",
+  "correct": true,
+  "peak_gpu_mib": 4178
+}

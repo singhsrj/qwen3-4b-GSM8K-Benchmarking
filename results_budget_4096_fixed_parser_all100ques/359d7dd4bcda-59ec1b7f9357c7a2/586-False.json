@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. Hannah needs to drink 100 ml of water for every 200 calories she burns. So first, I need to figure out how many calories she burns in total from aerobics and running. \n\nFirst, she does aerobics for 2 hours, and it burns 50. Wait, no, 500 calories per hour. So 2 hours of aerobics would be 2 * 500 calories. Let me calculate that. 2 hours * 500 cal/hour = 1000 calories from aerobics.\n\nThen she runs for 1 hour, which burns 600 calories per hour. So 1 hour * 600 cal/hour = 600 calories from running.\n\nTotal calories burned would be 1000 + 600 = 1600 calories.\n\nNow, the problem says she needs 100 ml of water for every 200 calories burned. So we need to find out how many 200-calorie units are in 1600 calories, and then multiply by 100 ml.\n\nLet's see. 1600 calories divided by 200 calories per 100 ml. So 1600 / 200 = 8. So that's 8 units of 200 calories. Then 8 * 100 ml = 800 ml.\n\nWait, let me check again. Maybe another way. The rate is 100 ml per 200 calories. So per calorie, it's 100/200 = 0.5 ml per calorie. So total water needed is 1600 calories * 0.5 ml/calorie = 800 ml. Yeah, that matches.\n\nSo the answer should be 800.\n</think>\n\nHannah burns a total of 1000 calories from aerobics (2 hours \u00d7 500 cal/hour) and 600 calories from running (1 hour \u00d7 600 cal/hour), totaling 1600 calories. At a rate of 100 ml per 200 calories, she needs (1600 / 200) \u00d7 100 = 800 ml of water.\n\n####800",
+  "prediction": "800",
+  "seconds": 8.505504300001121,
+  "ttft": 0.10263510000004317,
+  "visible_s": 0.10263510000004317,
+  "tokens": 511,
+  "thinking_chars": 0,
+  "tps": 60.81376433997652,
+  "truncated": false,
+  "id": 586,
+  "thinking": false,
+  "question": "Hannah needs to drink 100 ml of water for every 200 calories she burns. She spends 2 hours doing aerobics, which burns 500 calories/hour, and 1 hour running, which burns 600 calories/hour. How many ml of water does she need to drink?",
+  "gold": "800",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

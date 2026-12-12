@@ -1,0 +1,17 @@
+{
+  "answer": "First, the first basket has 10 eggs.  \nThe second basket has twice as many eggs as the first, so $ 10 \\times 2 = 20 $.  \nAdding both baskets together: $ 10 + 20 = 30 $.  \n\n#### 30",
+  "prediction": "30",
+  "seconds": 5.433063000000402,
+  "ttft": 0.08966829999917536,
+  "visible_s": 4.410938499999247,
+  "tokens": 327,
+  "thinking_chars": 847,
+  "tps": 61.202477071998636,
+  "truncated": false,
+  "id": 1308,
+  "thinking": true,
+  "question": "If there are 10 eggs in a basket, and there are twice as many eggs in a second basket, how many eggs are in both baskets put together?",
+  "gold": "30",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

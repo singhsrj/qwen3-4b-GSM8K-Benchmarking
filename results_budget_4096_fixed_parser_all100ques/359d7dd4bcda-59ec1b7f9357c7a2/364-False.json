@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's try to figure out this problem step by step. So, the question is about how many fourth-grade boys were at Small Tree School on Friday. \n\nFirst, let's list out what we know. There are 96 fourth-graders in total. 43 of them are girls. So, if we subtract the number of girls from the total, we can find the number of boys. Let me check that. Total students = girls + boys. So boys = total - girls. That would be 96 - 43. Let me calculate that. 96 minus 40 is 56, then minus 3 more is 53. So there are 53 boys in total.\n\nBut wait, the problem says that on Friday, 5 fourth-grade girls and 4 fourth-grade boys were absent. So we need to find out how many boys were present on Friday. The total boys are 53, and 4 were absent, so present boys would be total boys minus absent boys. \n\nLet me make sure. Total students: 96. Girls: 43. So boys: 96 - 43 = 53. Correct. Then, absent girls: 5, absent boys: 4. So present girls would be 43 - 5 = 38, but we don't need that. We need present boys: total boys (53) minus absent boys (4) = 53 - 4 = . Let's calculate that. 53 minus 4 is 49. \n\nWait, let me double-check. Total students: 96. Girls: 43, so boys: 53. Absent boys: 4, so present boys: 53 - 4 = 49. That seems right. \n\nIs there any chance I made a mistake here? Let's see. If 43 girls are total, and 5 were absent, then present girls are 38. Present boys are total boys (53) minus 4 absent boys, so 49. Total present students would be 38 + 49 = 87. Let's check total students minus absent students: 96 - (5 + 4) = 96 - 9 = 87. That matches. So that's a good check. \n\nSo the answer should be 49.\n</think>\n\nTo determine how many fourth-grade boys were at Small Tree School on Friday, we begin by analyzing the total number of students and the gender distribution.\n\n---\n\n### Step 1: Total Students and Gender Distribution\n\nWe are told:\n\n- Total fourth-graders at Small Tree School = **96**\n- Number of girls = **43**\n\nSo, the number of boys is:\n\n$$\n\\text{Boys} = 96 - 43 = 53\n$$\n\n---\n\n### Step 2: Absentees\n\nOn Friday:\n\n- **5 girls** were absent\n- **4 boys** were absent\n\nThis means the number of **boys present** on Friday is:\n\n$$\n\\text{Present boys} = \\text{Total boys} - \\text{Absent boys} = 53 - 4 = 49\n$$\n\n---\n\n### Step 3: Verification (Optional but Helpful)\n\nWe can verify this by checking the total number of students present:\n\n- Present girls = $ 43 - 5 = 38 $\n- Present boys = $ 53 - 4 = 49 $\n- Total present students = $ 38 + 49 = 87 $\n\nAlso, total absent students = $ 5 + 4 = 9 $\n\nSo, $ 96 - 9 = 87 $, which matches. This confirms our calculation.\n\n---\n\n#### Final Answer:\n####\n49",
+  "prediction": "49",
+  "seconds": 13.54818669999986,
+  "ttft": 0.11042430000088643,
+  "visible_s": 0.11042430000088643,
+  "tokens": 811,
+  "thinking_chars": 0,
+  "tps": 60.353874636890694,
+  "truncated": false,
+  "id": 364,
+  "thinking": false,
+  "question": "There are 96 fourth-graders at Small Tree  School. 43 of them are girls. On Friday, 5 fourth-grade girls and 4 fourth-grade boys were absent. How many fourth grade boys were at Small Tree  School on Friday?",
+  "gold": "49",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

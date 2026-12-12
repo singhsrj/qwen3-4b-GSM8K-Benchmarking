@@ -1,0 +1,17 @@
+{
+  "answer": "Jessa is 20 years old.  \nJoan is five years older than Jessa: $20 + 5 = 25$.  \nMary is two years younger than Joan: $25 - 2 = 23$.  \nSum of their ages: $20 + 25 + 23 = 68$.  \n\n#### 68",
+  "prediction": "68",
+  "seconds": 9.528570800000125,
+  "ttft": 0.16843169999992824,
+  "visible_s": 8.222791000000143,
+  "tokens": 567,
+  "thinking_chars": 1432,
+  "tps": 60.57801037454518,
+  "truncated": false,
+  "id": 238,
+  "thinking": true,
+  "question": "Mary is two years younger than Joan, who is five years older than Jessa. If Jessa is 20 years old, what is the sum of the ages of the three girls?",
+  "gold": "68",
+  "correct": true,
+  "peak_gpu_mib": 4177
+}

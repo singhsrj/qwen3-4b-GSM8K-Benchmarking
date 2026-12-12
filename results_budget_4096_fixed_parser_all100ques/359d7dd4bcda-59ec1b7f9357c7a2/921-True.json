@@ -1,0 +1,17 @@
+{
+  "answer": "Abby eats 2 slices per day, and Josh eats twice as much, so Josh eats 4 slices per day. Together, they eat 2 + 4 = 6 slices per day. The loaf has 24 slices, so the number of days is 24 \u00f7 6 = 4.\n\n####\n4",
+  "prediction": "4",
+  "seconds": 5.95837610000126,
+  "ttft": 0.08217710000099032,
+  "visible_s": 4.838193700001284,
+  "tokens": 360,
+  "thinking_chars": 896,
+  "tps": 61.260412568458506,
+  "truncated": false,
+  "id": 921,
+  "thinking": true,
+  "question": "A loaf of bread has 24 slices. If Abby can eat 2 slices a day while Josh can eat twice as much, how many days will the loaf of bread last?",
+  "gold": "4",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

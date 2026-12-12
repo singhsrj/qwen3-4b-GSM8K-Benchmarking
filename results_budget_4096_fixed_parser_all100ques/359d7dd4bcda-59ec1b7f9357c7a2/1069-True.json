@@ -1,0 +1,17 @@
+{
+  "answer": "Mr Hezekiah initially dispatched 20 trucks, each carrying 20 tons of fertiliser. A quarter of the dispatched trucks (20) had mechanical failures, so $ \\frac{1}{4} \\times 20 = 5 $ trucks could not deliver. This leaves $ 20 - 5 = 15 $ trucks that successfully delivered the fertiliser. Each of these 15 trucks carried 20 tons, so the total fertiliser delivered is $ 15 \\times 20 = 300 $ tons.\n\n#### 300",
+  "prediction": "300",
+  "seconds": 12.490274200001295,
+  "ttft": 0.23242040000150155,
+  "visible_s": 10.42458710000028,
+  "tokens": 738,
+  "thinking_chars": 2221,
+  "tps": 60.2087137509686,
+  "truncated": false,
+  "id": 1069,
+  "thinking": true,
+  "question": "Mr Hezekiah had 20 trucks from his store supplying fertiliser to different farmers in his hometown dispatched for delivery on a particular day. Each truck was carrying 20 tons of fertiliser packed in bags. Two hours after the trucks had departed for delivery, Mr Hezekiah got the news that a quarter of the number of lorries dispatched for delivery had mechanical failures on the road and could not deliver the fertilisers to the farmers. Calculate the total number of tons of fertiliser that reached the farmers that day?",
+  "gold": "300",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

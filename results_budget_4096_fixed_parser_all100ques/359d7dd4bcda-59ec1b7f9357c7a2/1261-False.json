@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. I need to figure out how much Alicia spends on dry-cleaning in 5 weeks. First, let me break down the problem step by step.\n\nFirst, the problem says her weekly drop-off includes 5 blouses, 2 pants, and 1 skirt. Then the costs per item: $5.00 per blouse, $6..00 per skirt, and $8.00 per pair of pants. We need to calculate the total cost for 5 weeks.\n\nSo, maybe I should first find out the weekly cost, then multiply by 5 weeks. That seems like a good approach.\n\nLet me calculate the weekly cost first.\n\nWeekly items:\n- Blouses: 5\n- Pants: 2\n- Skirts: 1\n\nCost per item:\n- Blouse: $5.00 each\n- Skirt: $6.00 each\n- Pants: $8.00 each\n\nSo, weekly cost for blouses: 5 blouses * $5.00 = 25 dollars.\n\nWeekly cost for pants: 2 pants * $8.00 = 16 dollars.\n\nWeekly cost for skirts: 1 skirt * $6.00 = 6 dollars.\n\nThen total weekly cost is 25 + 16 + 6. Let me add those up. 25 + 16 is 41, then 41 + 6 is 47. So weekly cost is $47.\n\nWait, let me check that again. 5 blouses at $5 each: 5*5=25. Correct. 2 pants at $8 each: 2*8=16. Correct. 1 skirt at $6: 1*6=6. Correct. So 25+16=41, 41+6=47. So weekly is $47.\n\nThen for 5 weeks, it's 47 * 5. Let's calculate that. 40*5=200, 7*5=35, so 200+35=235. So total cost for 5 weeks is $235.\n\nWait, is there any chance I made a mistake here? Let me double-check.\n\nAlternative approach: Calculate total items over 5 weeks, then multiply by cost per item.\n\nTotal blouses in 5 weeks: 5 blouses/week *5 weeks =25 blouses.\n\nTotal pants: 2 pants/week *5 weeks=10 pants.\n\nTotal skirts:1 skirt/week *5 weeks=5 skirts.\n\nThen total cost:\n\nBlouses:25 * $5 = $125\n\nPants:10 * $8 = $80\n\nSkirts:5 * $6 = $30\n\nTotal cost: 125 +80 +30 = 235. Yes, that's the same as before. So that checks out.\n\nSo the answer should be 235.\n\nLet me just make sure I didn't misread the problem. The problem says \"5 blouses, 2 pants and 1 skirt\" per week. So weekly. Then per week costs are calculated as above. Then 5 weeks. Yep, seems right.\n\nSo the numeric answer is 235.\n</think>\n\nTo determine how much Alicia spends on dry-cleaning in 5 weeks, we begin by calculating the **weekly cost** of her laundry.\n\n---\n\n### Step 1: Calculate Weekly Cost\n\nAlicia drops off the following each week:\n\n- **5 blouses** at $5.00 each \u2192 $5 \\times 5 = 25$\n- **2 pants** at $8.00 each \u2192 $2 \\times 8 = 16$\n- **1 skirt** at $6.00 each \u2192 $1 \\times 6 = 6$\n\n**Total weekly cost** = $25 + 16 + 6 = 47$\n\n---\n\n### Step 2: Calculate Total Cost for 5 Weeks\n\nSince the weekly cost is $47, over 5 weeks the total cost is:\n\n$$\n47 \\times 5 = 235\n$$\n\n---\n\n### Final Answer\n\n#### 235",
+  "prediction": "235",
+  "seconds": 350.7113999000012,
+  "ttft": 0.1015283000015188,
+  "visible_s": 0.1015283000015188,
+  "tokens": 908,
+  "thinking_chars": 0,
+  "tps": 2.5899539940310916,
+  "truncated": false,
+  "id": 1261,
+  "thinking": false,
+  "question": "Alicia's clothes have to be sent to the dry cleaners weekly.  Her weekly drop-off includes 5 blouses, 2 pants and 1 skirt.  If they charge her $5.00 per blouse, $6.00 per skirt and $8.00 per pair of pants, how much does she spend on dry-cleaning in 5 weeks?",
+  "gold": "235",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

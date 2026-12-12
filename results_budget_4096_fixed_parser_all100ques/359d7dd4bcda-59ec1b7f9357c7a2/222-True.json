@@ -1,0 +1,17 @@
+{
+  "answer": "Andy plants 90 geraniums. The number of petunias is 40 fewer than geraniums, so petunias = 90 - 40 = 50. Total flowers = 90 + 50 = 140.\n\n#### 140",
+  "prediction": "140",
+  "seconds": 6.891066499999397,
+  "ttft": 0.14608099999986734,
+  "visible_s": 5.771592299999611,
+  "tokens": 387,
+  "thinking_chars": 953,
+  "tps": 57.3749067657765,
+  "truncated": false,
+  "id": 222,
+  "thinking": true,
+  "question": "Andy plants 90 geraniums and 40 fewer petunias that geraniums. How many flowers does he plant total?",
+  "gold": "140",
+  "correct": true,
+  "peak_gpu_mib": 4210
+}

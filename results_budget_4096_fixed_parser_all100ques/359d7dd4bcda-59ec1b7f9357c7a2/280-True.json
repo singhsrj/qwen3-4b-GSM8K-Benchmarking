@@ -1,0 +1,17 @@
+{
+  "answer": "Peter purchased 20 popsicles at $0.25 each, which costs 20 * 0.25 = $5. He also purchased 4 ice cream bars at $0.50 each, which costs 4 * 0.50 = $2. Adding these together, the total cost is $5 + $2 = $7.\n\n####7",
+  "prediction": "7",
+  "seconds": 6.785350500000277,
+  "ttft": 0.10177020000082848,
+  "visible_s": 5.484624900000199,
+  "tokens": 408,
+  "thinking_chars": 953,
+  "tps": 61.049065343298494,
+  "truncated": false,
+  "id": 280,
+  "thinking": true,
+  "question": "Peter purchased 20 popsicles at $0.25 each. He also purchased 4 ice cream bars at $0.50 each. How much did he pay in total in dollars?",
+  "gold": "7",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

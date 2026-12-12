@@ -1,0 +1,17 @@
+{
+  "answer": "Maria invited 4 friends, so there are 5 girls in total (Maria + 4 friends). \n\n- Each friend initially receives 2 water balloons: $4 \\times 2 = 8$.\n- Maria has 1 water balloon initially.\n- Total before mom gives more: $8 + 1 = 9$.\n- Mom gives each of the 5 girls 3 more water balloons: $5 \\times 3 = 15$.\n- Total after mom gives more: $9 + 15 = 24$.\n\nAlternatively, calculating per person:\n- Each friend gets $2 + 3 = 5$ balloons: $4 \\times 5 = 20$.\n- Maria gets $1 + 3 = 4$ balloons.\n- Total: $20 + 4 = 24$.\n\n#### 24",
+  "prediction": "24",
+  "seconds": 20.799968100000115,
+  "ttft": 0.13726010000391398,
+  "visible_s": 17.6771121999991,
+  "tokens": 1228,
+  "thinking_chars": 3618,
+  "tps": 59.43148940684518,
+  "truncated": false,
+  "id": 932,
+  "thinking": true,
+  "question": "Maria invited 4 of her friends over for a water balloon fight in the backyard. At the start of the game, Maria gave each of her friends 2 water balloons. She had one water balloon for herself.  Then her mom came out and gave each person 3 more balloons.  How many total balloons did the girls have?",
+  "gold": "24",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

@@ -1,0 +1,17 @@
+{
+  "answer": "To determine how many total hours the firefighters need to fundraise to reach their goal of $6300, we begin by calculating the rate at which they raise money.\n\n---\n\n### Step 1: Determine the hourly fundraising rate\n\nThey raised **$2100** in **3 hours**, so the rate per hour is:\n\n$$\n\\frac{2100}{3} = 700\n$$\n\nSo, they raise **$700 per hour**.\n\n---\n\n### Step 2: Calculate total time needed to reach the goal\n\nThe total amount they need to raise is **$6300**. At a rate of **$700 per hour**, the total number of hours required is:\n\n$$\n\\frac{6300}{700} = 9\n$$\n\nThis means it will take **9 hours** to raise the full $6300 at the current rate.\n\n---\n\n### Final Check\n\n- In **3 hours**, they raised $2100 (as given).\n- In **6 more hours**, they would raise $4200 (since $700 \u00d7 6 = $4200).\n- Total raised: $2100 + $4200 = $6300 \u2192 Goal achieved.\n\nThus, the total time required is indeed **9 hours**.\n\n#### 9",
+  "prediction": "9",
+  "seconds": 11.923240800002532,
+  "ttft": 0.14774020000186283,
+  "visible_s": 7.082976300000155,
+  "tokens": 708,
+  "thinking_chars": 1292,
+  "tps": 60.123921516542694,
+  "truncated": false,
+  "id": 706,
+  "thinking": true,
+  "question": "The local firefighters are doing a \u201cfill the boot\u201d fundraiser. Their goal is to raise $6300. After the first 3 hours, they have raised $2100.  For how many hours do they have to fundraise in total to reach their goal, assuming an equal amount raised in every hour?",
+  "gold": "9",
+  "correct": true,
+  "peak_gpu_mib": 4057
+}

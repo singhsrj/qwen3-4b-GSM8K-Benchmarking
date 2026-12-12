@@ -1,0 +1,17 @@
+{
+  "answer": "Okay, let's see. So Dean's mom gave him $28 to go to the toy store. He bought 6 toy cars and 5 teddy bears. Each toy car is $2, and each teddy bear is $1. Then his mom gives him an extra $10. We need to find out how much money he has left.\n\nFirst, I should figure out how much he spent on the toys. Let's break it down. For the toy cars: 6 cars times $2 each. So that's 6 * 2 = $12. Then the teddy bears: 5 bears times $1 each, so 5 * 1 = $5. So total spent is $12 + $5 = $17.\n\nHe originally had $28. So after buying the toys, he has $28 - $17 = $11 left. Then his mom gives him an extra $10. So we add that to the remaining money: $11 + $10 = $21. Wait, is that right?\n\nLet me check again. Original money: $28. Cost of cars: 6 * $2 = $12. Cost of bears: 5 * $1 = $5. Total spent: 12 + 5 = $17. So remaining after purchase: 28 - 17 = $11. Then extra $10 from mom: 11 + 10 = $21. Yeah, that seems correct.\n\nWait, but let me make sure I didn't miss anything. The problem says \"his mother then feels generous and decides to give him an extra $10\". So the extra $10 is after he already spent the money. So yes, he had $28, spent $17, so $11 left, then gets $10 more, so total $21. That makes sense.\n\nI think that's it. So the answer should be 21.\n</think>\n\nDean started with $28.  \n- Cost of 6 toy cars: $6 \\times 2 = $12  \n- Cost of 5 teddy bears: $5 \\times 1 = $5  \n- Total spent: $12 + $5 = $17  \n- Remaining after purchase: $28 - $17 = $11  \n- Extra $10 from mother: $11 + $10 = $21  \n\n#### 21",
+  "prediction": "21",
+  "seconds": 8.798769199998787,
+  "ttft": 0.152956500000073,
+  "visible_s": 0.152956500000073,
+  "tokens": 525,
+  "thinking_chars": 0,
+  "tps": 60.722416321907914,
+  "truncated": false,
+  "id": 356,
+  "thinking": false,
+  "question": "Dean's mother gave him $28 to go to the toy store. Dean bought 6 toy cars and 5 teddy bears. Each toy car cost $2 and each teddy bear cost $1. His mother then feels generous and decides to give him an extra $10. How much money does Dean have left?",
+  "gold": "21",
+  "correct": true,
+  "peak_gpu_mib": 4180
+}

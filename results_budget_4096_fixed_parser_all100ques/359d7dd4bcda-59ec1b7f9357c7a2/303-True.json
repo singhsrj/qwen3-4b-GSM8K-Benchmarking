@@ -1,0 +1,17 @@
+{
+  "answer": "Elise has been selling her Dad's collection of 250 books for three years. Each book sells for $20. She sold twice as many books in the first year as she has sold in the current year. There are currently 50 unsold books, and her sales number this year is 45. We need to find the total amount of money she earned in the second year.\n\n---\n\n### Step 1: Understand the Total Books Sold\n\n- Total books initially: **250**\n- Currently unsold books: **50**\n- Therefore, total books sold over the three years:  \n  $$\n  250 - 50 = 200\n  $$\n\n---\n\n### Step 2: Define the Sales for Each Year\n\nLet:\n- $ S_1 $ = sales in the first year\n- $ S_2 $ = sales in the second year\n- $ S_3 $ = sales in the current year (third year)\n\nFrom the problem:\n- $ S_3 = 45 $ (sales this year)\n- $ S_1 = 2 \\times S_3 = 2 \\times 45 = 90 $\n- Total books sold over three years: $ S_1 + S_2 + S_3 = 200 $\n\nSubstitute known values:\n$$\n90 + S_2 + 45 = 200\n$$\n$$\nS_2 = 200 - 90 - 45 = 65\n$$\n\n---\n\n### Step 3: Calculate Money Earned in the Second Year\n\nEach book sells for $20, so:\n$$\n\\text{Money earned in second year} = S_2 \\times 20 = 65 \\times 20 = 1300\n$$\n\n---\n\n#### Final Answer\n####\n1300",
+  "prediction": "1300",
+  "seconds": 961.4315217000039,
+  "ttft": 0.34496000000217464,
+  "visible_s": 953.6231498000052,
+  "tokens": 3836,
+  "thinking_chars": 12307,
+  "tps": 3.9913184453756387,
+  "truncated": false,
+  "id": 303,
+  "thinking": true,
+  "question": "Elise has been selling her Dad's collection of 250 books for three years. Each book sells at 20$, and she sold twice as many books in the first year as she has sold in the current year. There are currently 50 unsold books, and her sales number this year is 45. What's the total amount of money she earned in the second year?",
+  "gold": "1300",
+  "correct": true,
+  "peak_gpu_mib": 4064
+}
